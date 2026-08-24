@@ -337,6 +337,156 @@ const translations = {
     hi: "कुल",
     mr: "एकूण",
   },
+  withdrawCheckTitle: {
+    en: "Withdrawal Eligibility Checker",
+    hi: "निकासी पात्रता जांच",
+    mr: "पैसे काढण्याची पात्रता तपासा",
+  },
+  withdrawCheckSubtitle: {
+    en: "3 quick questions. No forms, no jargon.",
+    hi: "3 आसान सवाल. कोई फॉर्म नहीं, कोई जटिल शब्द नहीं.",
+    mr: "3 सोपे प्रश्न. फॉर्म नाही, अवघड शब्द नाहीत.",
+  },
+  questionLabel: {
+    en: "Question",
+    hi: "प्रश्न",
+    mr: "प्रश्न",
+  },
+  ofLabel: {
+    en: "of",
+    hi: "में से",
+    mr: "पैकी",
+  },
+  q1Title: {
+    en: "Why do you need the money?",
+    hi: "आपको पैसों की ज़रूरत क्यों है?",
+    mr: "तुम्हाला पैशांची गरज का आहे?",
+  },
+  q2Title: {
+    en: "How long have you been in EPFO?",
+    hi: "आप कितने समय से EPFO में हैं?",
+    mr: "तुम्ही किती काळापासून EPFO मध्ये आहात?",
+  },
+  q2Confirmed: {
+    en: "Confirmed from your records",
+    hi: "आपके रिकॉर्ड से पुष्टि की गई",
+    mr: "तुमच्या नोंदींवरून पुष्टी केली",
+  },
+  q3Title: {
+    en: "Are you currently employed?",
+    hi: "क्या आप वर्तमान में कार्यरत हैं?",
+    mr: "तुम्ही सध्या नोकरीत आहात का?",
+  },
+  q3Employed: {
+    en: "Yes, I'm employed",
+    hi: "हाँ, मैं कार्यरत हूँ",
+    mr: "होय, मी नोकरीत आहे",
+  },
+  q3NotEmployed: {
+    en: "No, I left my job",
+    hi: "नहीं, मैंने नौकरी छोड़ दी",
+    mr: "नाही, मी नोकरी सोडली",
+  },
+  q3WhenLeft: {
+    en: "When did you leave?",
+    hi: "आपने कब छोड़ी?",
+    mr: "तुम्ही कधी सोडली?",
+  },
+  reasonMedical: {
+    en: "Medical",
+    hi: "चिकित्सा",
+    mr: "वैद्यकीय",
+  },
+  reasonMarriage: {
+    en: "Marriage",
+    hi: "विवाह",
+    mr: "विवाह",
+  },
+  reasonEducation: {
+    en: "Education",
+    hi: "शिक्षा",
+    mr: "शिक्षण",
+  },
+  reasonHouse: {
+    en: "House Purchase",
+    hi: "घर खरीदना",
+    mr: "घर खरेदी",
+  },
+  reasonHomeLoan: {
+    en: "Home Loan Repayment",
+    hi: "होम लोन चुकाना",
+    mr: "गृह कर्ज परतफेड",
+  },
+  reasonRenovation: {
+    en: "Renovation",
+    hi: "नवीनीकरण",
+    mr: "नूतनीकरण",
+  },
+  reasonUnemployed: {
+    en: "Lost Job",
+    hi: "नौकरी छूटी",
+    mr: "नोकरी गेली",
+  },
+  reasonFullWithdrawal: {
+    en: "Full Withdrawal",
+    hi: "पूर्ण निकासी",
+    mr: "पूर्ण पैसे काढणे",
+  },
+  reasonSpecial: {
+    en: "Special Circumstances",
+    hi: "विशेष परिस्थिति",
+    mr: "विशेष परिस्थिती",
+  },
+  resultEligibleTitle: {
+    en: "You're Eligible!",
+    hi: "आप पात्र हैं!",
+    mr: "तुम्ही पात्र आहात!",
+  },
+  resultNotEligibleTitle: {
+    en: "Not Eligible Yet",
+    hi: "अभी पात्र नहीं हैं",
+    mr: "अद्याप पात्र नाही",
+  },
+  maxWithdrawalLabel: {
+    en: "Maximum Withdrawal Amount",
+    hi: "अधिकतम निकासी राशि",
+    mr: "कमाल पैसे काढण्याची रक्कम",
+  },
+  balanceRemainingLabel: {
+    en: "will remain in your account after withdrawal",
+    hi: "निकासी के बाद आपके खाते में शेष रहेंगे",
+    mr: "पैसे काढल्यानंतर तुमच्या खात्यात शिल्लक राहतील",
+  },
+  tdsNote: {
+    en: "TDS (tax) may apply since your service is under 5 years and the amount exceeds ₹50,000.",
+    hi: "TDS (कर) लागू हो सकता है क्योंकि आपकी सेवा 5 वर्ष से कम है और राशि ₹50,000 से अधिक है.",
+    mr: "TDS (कर) लागू होऊ शकतो कारण तुमची सेवा 5 वर्षांपेक्षा कमी आहे आणि रक्कम ₹50,000 पेक्षा जास्त आहे.",
+  },
+  startWithdrawal: {
+    en: "Start Withdrawal",
+    hi: "निकासी शुरू करें",
+    mr: "पैसे काढणे सुरू करा",
+  },
+  explainInHindi: {
+    en: "Explain in Hindi",
+    hi: "अंग्रेज़ी में समझाएं",
+    mr: "हिंदीत समजावा",
+  },
+  talkToAiAssistant: {
+    en: "Talk to AI Assistant",
+    hi: "AI सहायक से बात करें",
+    mr: "AI सहाय्यकाशी बोला",
+  },
+  backButton: {
+    en: "Back",
+    hi: "वापस",
+    mr: "मागे",
+  },
+  startOver: {
+    en: "Start Over",
+    hi: "फिर से शुरू करें",
+    mr: "पुन्हा सुरू करा",
+  },
 } as const;
 
 export type TranslationKey = keyof typeof translations;
