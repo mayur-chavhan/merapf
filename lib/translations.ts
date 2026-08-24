@@ -257,6 +257,86 @@ const translations = {
     hi: "आपके EPF पर 8.25% टैक्स-फ्री ब्याज मिलता है. यह ज़्यादातर FD से बेहतर है!",
     mr: "तुमच्या EPF वर 8.25% करमुक्त व्याज मिळते. हे बहुतांश FD पेक्षा चांगले आहे!",
   },
+  passbookTitle: {
+    en: "Passbook",
+    hi: "पासबुक",
+    mr: "पासबुक",
+  },
+  balanceBreakdown: {
+    en: "Balance Breakdown",
+    hi: "शेष विवरण",
+    mr: "शिल्लक तपशील",
+  },
+  employeeShareLabel: {
+    en: "Employee Share",
+    hi: "कर्मचारी हिस्सा",
+    mr: "कर्मचारी हिस्सा",
+  },
+  employerShareLabel: {
+    en: "Employer Share",
+    hi: "नियोक्ता हिस्सा",
+    mr: "नियोक्ता हिस्सा",
+  },
+  epsShareLabel: {
+    en: "EPS Share",
+    hi: "EPS हिस्सा",
+    mr: "EPS हिस्सा",
+  },
+  monthlyContributions: {
+    en: "12-Month Contributions",
+    hi: "12-महीने का योगदान",
+    mr: "१२-महिन्यांचे योगदान",
+  },
+  interestEarnedLabel: {
+    en: "Interest Earned",
+    hi: "अर्जित ब्याज",
+    mr: "मिळालेले व्याज",
+  },
+  interestRateAnnum: {
+    en: "p.a.",
+    hi: "प्रति वर्ष",
+    mr: "दरवर्षी",
+  },
+  transactionHistory: {
+    en: "Transaction History",
+    hi: "लेन-देन इतिहास",
+    mr: "व्यवहार इतिहास",
+  },
+  credited: {
+    en: "Credited",
+    hi: "जमा",
+    mr: "जमा",
+  },
+  loadMore: {
+    en: "Load more",
+    hi: "और देखें",
+    mr: "आणखी पहा",
+  },
+  aiInsightTitle: {
+    en: "AI Insight",
+    hi: "AI जानकारी",
+    mr: "AI माहिती",
+  },
+  aiInsightText: {
+    en: "Your employer has been consistent with contributions for 12 months. Your corpus is growing at ~₹60K/year. At this rate, you'll have ₹12L by age 45.",
+    hi: "आपके नियोक्ता ने 12 महीनों से लगातार योगदान दिया है. आपका कोष ~₹60K/वर्ष की दर से बढ़ रहा है. इस दर से, 45 वर्ष की आयु तक आपके पास ₹12L होंगे.",
+    mr: "तुमच्या नियोक्त्याने १२ महिने सातत्याने योगदान दिले आहे. तुमचा निधी ~₹60K/वर्ष दराने वाढत आहे. या दराने, वयाच्या ४५ व्या वर्षी तुमच्याकडे ₹12L असतील.",
+  },
+  downloadStatement: {
+    en: "Download Statement",
+    hi: "स्टेटमेंट डाउनलोड करें",
+    mr: "स्टेटमेंट डाउनलोड करा",
+  },
+  downloadStarted: {
+    en: "Download started",
+    hi: "डाउनलोड शुरू हुआ",
+    mr: "डाउनलोड सुरू झाले",
+  },
+  total: {
+    en: "Total",
+    hi: "कुल",
+    mr: "एकूण",
+  },
 } as const;
 
 export type TranslationKey = keyof typeof translations;
