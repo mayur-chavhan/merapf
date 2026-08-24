@@ -40,3 +40,8 @@ next-env.d.ts
 
 # OpenCode
 .opencode/
+# Graphify — don't commit transient state
+.graphify/branch.json
+.graphify/worktree.json
+.graphify/needs_update
+.graphify/cache/

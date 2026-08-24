@@ -1,0 +1,198 @@
+{
+  "app/api/ai/chat/route.ts": {
+    "mtime": 1787600041309.497,
+    "hash": "4f7fd1d727e7acbd2c314aaab3e1e12c"
+  },
+  "app/claim/file/page.tsx": {
+    "mtime": 1787598889216.3074,
+    "hash": "5d0e1e14733c31a5896c5788a61957cf"
+  },
+  "app/claims/page.tsx": {
+    "mtime": 1787598889216.3074,
+    "hash": "aa78b08996833b8cf49b13528b51a144"
+  },
+  "app/dashboard/page.tsx": {
+    "mtime": 1787600496782.5337,
+    "hash": "79b9f7fb54b27e015b48e12e52314d40"
+  },
+  "app/help/page.tsx": {
+    "mtime": 1787600041309.497,
+    "hash": "f946b7c328c26c6a155a5749792f97e1"
+  },
+  "app/insurance/page.tsx": {
+    "mtime": 1787600041309.497,
+    "hash": "c208b3ef10eca2b4b06f053fa7b67962"
+  },
+  "app/layout.tsx": {
+    "mtime": 1787597190324.5505,
+    "hash": "52e381f661d071870a478846bec17b2b"
+  },
+  "app/page.tsx": {
+    "mtime": 1787600496782.7893,
+    "hash": "7ffe07e448dfbe071d10899392ab345d"
+  },
+  "app/passbook/page.tsx": {
+    "mtime": 1787597909006.1746,
+    "hash": "85a38aa8fab2e081b173776b62d28da1"
+  },
+  "app/pension/calculator/page.tsx": {
+    "mtime": 1787599381606.5598,
+    "hash": "ffca02c60f5f84d02becb530895b1354"
+  },
+  "app/providers.tsx": {
+    "mtime": 1787597190325.5505,
+    "hash": "24f4b28b14d72eb54ff9633068b2498d"
+  },
+  "app/transfer/page.tsx": {
+    "mtime": 1787599381606.5598,
+    "hash": "72130bd7fedc06888fc0469249542cbc"
+  },
+  "app/withdraw/check/page.tsx": {
+    "mtime": 1787598889216.3074,
+    "hash": "f1dcb6a0b6bd8000da76f6c754a64335"
+  },
+  "components/app-shell.tsx": {
+    "mtime": 1787597190325.5505,
+    "hash": "f4f0a26b768b09c1785d9bda4472452c"
+  },
+  "components/language-toggle.tsx": {
+    "mtime": 1787597190326.8735,
+    "hash": "7404ae1964b8617e3767e8bda3e92aba"
+  },
+  "components/ui/badge.tsx": {
+    "mtime": 1787597190326.8735,
+    "hash": "d418e7d17e73d698299284a0e46e3e9f"
+  },
+  "components/ui/button.tsx": {
+    "mtime": 1787597190327.1223,
+    "hash": "4870ecf032591e7dc71cd4e3c36bb683"
+  },
+  "components/ui/card.tsx": {
+    "mtime": 1787597190327.1223,
+    "hash": "9f1da48791217371e13fa28ce90ae444"
+  },
+  "components/ui/dialog.tsx": {
+    "mtime": 1787597190327.1223,
+    "hash": "b50bd6bf4e382e6550c29c49f65ca7a9"
+  },
+  "components/ui/input.tsx": {
+    "mtime": 1787597190327.1223,
+    "hash": "962daebde14319230f0cbf88a8472f70"
+  },
+  "components/ui/progress.tsx": {
+    "mtime": 1787597190327.1223,
+    "hash": "97b0fc2e77eba6412131f9d54dc68a8a"
+  },
+  "components/ui/separator.tsx": {
+    "mtime": 1787597190327.1223,
+    "hash": "85fd1a835601a122f1f226ccb31a0d67"
+  },
+  "components/ui/slider.tsx": {
+    "mtime": 1787597190327.1223,
+    "hash": "cdffafb46d7180eb37b9983cf79e3ab7"
+  },
+  "components/ui/tabs.tsx": {
+    "mtime": 1787597190327.1223,
+    "hash": "c29805833a6aa95e1a36e7896a76a571"
+  },
+  "components/ui/toast.tsx": {
+    "mtime": 1787597190327.1223,
+    "hash": "153f9642aaa5749ff413c4236b2309eb"
+  },
+  "components/ui/toaster.tsx": {
+    "mtime": 1787597190327.5505,
+    "hash": "fcdccc15f76eb7acaa4e68813634da20"
+  },
+  "hooks/use-toast.ts": {
+    "mtime": 1787597190328.5505,
+    "hash": "8be7876e08c12ac4eea618920cd25285"
+  },
+  "lib/translations.ts": {
+    "mtime": 1787600041310.1191,
+    "hash": "b92ced9b5e3a7b4d1729b1e935287c82"
+  },
+  "lib/utils.ts": {
+    "mtime": 1787597190330.2993,
+    "hash": "5a6fd53fdcf2be529e9cc0b718fde352"
+  },
+  "lib/withdrawal-rules.ts": {
+    "mtime": 1787598396725.2412,
+    "hash": "fc6665e548e37b99b6e8372432703180"
+  },
+  "next.config.mjs": {
+    "mtime": 1787597190330.2993,
+    "hash": "21958f5752add43cc47ab0ff5172cd46"
+  },
+  "postcss.config.mjs": {
+    "mtime": 1787597190330.5505,
+    "hash": "b7941c02b947e17ae32f67ae7e664ec8"
+  },
+  "tailwind.config.ts": {
+    "mtime": 1787600496782.7893,
+    "hash": "04218ee4762f40a06f14c784feaf15e1"
+  },
+  ".scratch/001-project-skeleton-and-login.md": {
+    "mtime": 1787596313345.9114,
+    "hash": "58ff0e276d5a8d47e68b653052ba64ce"
+  },
+  ".scratch/002-dashboard-with-balance-and-schemes.md": {
+    "mtime": 1787596313345.9758,
+    "hash": "dd2b3757ef7843ba5d62d2e1e8364f7b"
+  },
+  ".scratch/003-passbook-with-charts.md": {
+    "mtime": 1787596313346.0247,
+    "hash": "63f8eeebb61f90ba85c93b608c367d09"
+  },
+  ".scratch/004-withdrawal-eligibility-checker.md": {
+    "mtime": 1787596313346.0835,
+    "hash": "a9ca3bcc4f4642dc8892e73737b77de6"
+  },
+  ".scratch/005-claim-filing-wizard.md": {
+    "mtime": 1787596313346.14,
+    "hash": "72fac18fd713d310c04de32ce995e642"
+  },
+  ".scratch/006-claim-status-tracker.md": {
+    "mtime": 1787596313346.2178,
+    "hash": "cc3faf508626208a5b01de450a165f9b"
+  },
+  ".scratch/007-pension-calculator-and-transfer.md": {
+    "mtime": 1787596313346.268,
+    "hash": "159e85ca89ee9e66f8ea7e93235ff6aa"
+  },
+  ".scratch/008-edli-insurance-and-ai-chatbot.md": {
+    "mtime": 1787596313346.3167,
+    "hash": "71923df3fcb19fb38ee1a8d10b1aa2ab"
+  },
+  "CLAUDE.md": {
+    "mtime": 1787596259660.3389,
+    "hash": "7ebe1b8ca06617e3448d75d4e6d727ad"
+  },
+  "CONTEXT.md": {
+    "mtime": 1787596186449.482,
+    "hash": "9e15429e676f54df1348045276f890a2"
+  },
+  "PRD.md": {
+    "mtime": 1787579197578.9297,
+    "hash": "618a52bb2687020721fa11bd470eeab9"
+  },
+  "docs/adr/001-tech-stack.md": {
+    "mtime": 1787596349153.164,
+    "hash": "98ce6d149f4effe4816f083b76a32704"
+  },
+  "docs/agents/domain.md": {
+    "mtime": 1787596272443.102,
+    "hash": "52028a34118fa4cbc3c74243f9fc84d4"
+  },
+  "docs/agents/issue-tracker.md": {
+    "mtime": 1787596272443.0068,
+    "hash": "70482eff16b770bcc565ab631d60b925"
+  },
+  "docs/agents/triage-labels.md": {
+    "mtime": 1787596272443.0588,
+    "hash": "195fb32d43002d2040c95452bb2c9716"
+  },
+  "specs/openspec.md": {
+    "mtime": 1787596349145.164,
+    "hash": "1df36a2578aa7fc2e8049521e8f3ae62"
+  }
+}
