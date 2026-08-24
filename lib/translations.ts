@@ -712,6 +712,176 @@ const translations = {
     hi: "दावा दर्ज करें",
     mr: "दावा दाखल करा",
   },
+  pensionCalcTitle: {
+    en: "Pension Calculator",
+    hi: "पेंशन कैलकुलेटर",
+    mr: "पेन्शन कॅल्क्युलेटर",
+  },
+  pensionCalcSubtitle: {
+    en: "See how much monthly pension you will get at retirement",
+    hi: "देखें सेवानिवृत्ति पर आपको कितनी मासिक पेंशन मिलेगी",
+    mr: "निवृत्तीनंतर तुम्हाला किती मासिक पेन्शन मिळेल ते पहा",
+  },
+  sliderCurrentService: {
+    en: "Your Current Service",
+    hi: "आपकी वर्तमान सेवा",
+    mr: "तुमची सध्याची सेवा",
+  },
+  sliderYearsToRetirement: {
+    en: "Years until retirement (age 58)",
+    hi: "सेवानिवृत्ति तक वर्ष (आयु 58)",
+    mr: "निवृत्तीपर्यंतची वर्षे (वय ५८)",
+  },
+  sliderExpectedSalary: {
+    en: "Expected salary at retirement",
+    hi: "सेवानिवृत्ति पर अपेक्षित वेतन",
+    mr: "निवृत्तीच्या वेळी अपेक्षित पगार",
+  },
+  estimatedMonthlyPension: {
+    en: "Estimated Monthly Pension",
+    hi: "अनुमानित मासिक पेंशन",
+    mr: "अंदाजित मासिक पेन्शन",
+  },
+  startingAtAge58: {
+    en: "Starting at age 58",
+    hi: "58 वर्ष की आयु से शुरू",
+    mr: "वयाच्या ५८ पासून सुरू",
+  },
+  requirementsTitle: {
+    en: "Requirements",
+    hi: "आवश्यकताएं",
+    mr: "आवश्यकता",
+  },
+  reqServiceYears: {
+    en: "10+ years of service",
+    hi: "10+ वर्ष की सेवा",
+    mr: "10+ वर्षांची सेवा",
+  },
+  reqAge: {
+    en: "Age 58 (or 50 for early pension with reduction)",
+    hi: "आयु 58 (या कटौती के साथ जल्दी पेंशन के लिए 50)",
+    mr: "वय ५८ (किंवा कपातीसह लवकर पेन्शनसाठी ५०)",
+  },
+  reqSalaryCap: {
+    en: "Salary cap of ₹15,000/month for calculation",
+    hi: "गणना के लिए ₹15,000/माह की वेतन सीमा",
+    mr: "गणनेसाठी ₹15,000/महिना पगार मर्यादा",
+  },
+  downloadProjection: {
+    en: "Download Projection (PDF)",
+    hi: "प्रोजेक्शन डाउनलोड करें (PDF)",
+    mr: "प्रोजेक्शन डाउनलोड करा (PDF)",
+  },
+  aiFoundTitle: {
+    en: "AI Found Something Important!",
+    hi: "AI को कुछ महत्वपूर्ण मिला!",
+    mr: "AI ला काहीतरी महत्त्वाचे सापडले!",
+  },
+  oldAccountIntro: {
+    en: "You have money in an old PF account from your previous employer:",
+    hi: "आपके पिछले नियोक्ता के एक पुराने PF खाते में पैसा है:",
+    mr: "तुमच्या मागील नियोक्त्याच्या जुन्या PF खात्यात पैसे आहेत:",
+  },
+  previousEmployerLabel: {
+    en: "Previous Employer",
+    hi: "पिछला नियोक्ता",
+    mr: "मागील नियोक्ता",
+  },
+  pfAccountLabel: {
+    en: "PF Account",
+    hi: "PF खाता",
+    mr: "PF खाते",
+  },
+  balanceLabel: {
+    en: "Balance",
+    hi: "शेष राशि",
+    mr: "शिल्लक",
+  },
+  lastContributionLabel: {
+    en: "Last contribution",
+    hi: "अंतिम योगदान",
+    mr: "शेवटचे योगदान",
+  },
+  inactiveWarning: {
+    en: "This account is inactive (3+ years). It will stop earning interest if not transferred.",
+    hi: "यह खाता निष्क्रिय है (3+ वर्ष). यदि ट्रांसफर नहीं किया गया तो यह ब्याज कमाना बंद कर देगा.",
+    mr: "हे खाते निष्क्रिय आहे (3+ वर्षे). ट्रान्सफर न केल्यास व्याज मिळणे बंद होईल.",
+  },
+  transferBenefitsTitle: {
+    en: "Benefits of Transferring",
+    hi: "ट्रांसफर करने के लाभ",
+    mr: "ट्रान्सफर करण्याचे फायदे",
+  },
+  benefitPensionYears: {
+    en: "Adds 4 years to your pension service",
+    hi: "आपकी पेंशन सेवा में 4 वर्ष जोड़ता है",
+    mr: "तुमच्या पेन्शन सेवेत 4 वर्षे जोडते",
+  },
+  benefitEdli: {
+    en: "Keeps EDLI ₹7L life cover active",
+    hi: "EDLI ₹7L जीवन कवर सक्रिय रखता है",
+    mr: "EDLI ₹7L जीवन विमा सक्रिय ठेवते",
+  },
+  benefitTds: {
+    en: "Avoids TDS on early withdrawal",
+    hi: "जल्दी निकासी पर TDS से बचाता है",
+    mr: "लवकर पैसे काढल्यास TDS टाळते",
+  },
+  benefitSimpler: {
+    en: "All money in one account = simpler",
+    hi: "एक खाते में सारा पैसा = आसान",
+    mr: "एका खात्यात सर्व पैसे = सोपे",
+  },
+  transferFormTitle: {
+    en: "Transfer Details",
+    hi: "ट्रांसफर विवरण",
+    mr: "ट्रान्सफर तपशील",
+  },
+  transferFromLabel: {
+    en: "Transfer From",
+    hi: "ट्रांसफर से",
+    mr: "ट्रान्सफर कडून",
+  },
+  transferToLabel: {
+    en: "Transfer To",
+    hi: "ट्रांसफर को",
+    mr: "ट्रान्सफर करण्यासाठी",
+  },
+  amountToTransferLabel: {
+    en: "Amount to transfer",
+    hi: "ट्रांसफर की जाने वाली राशि",
+    mr: "ट्रान्सफर करायची रक्कम",
+  },
+  pensionServiceAddedLabel: {
+    en: "Pension service years added",
+    hi: "जोड़े गए पेंशन सेवा वर्ष",
+    mr: "जोडलेली पेन्शन सेवा वर्षे",
+  },
+  confirmDetailsCheckbox: {
+    en: "I confirm these details are correct",
+    hi: "मैं पुष्टि करता हूं कि यह विवरण सही है",
+    mr: "मी पुष्टी करतो की हे तपशील बरोबर आहेत",
+  },
+  submitTransfer: {
+    en: "Submit Transfer Request",
+    hi: "ट्रांसफर अनुरोध जमा करें",
+    mr: "ट्रान्सफर विनंती सबमिट करा",
+  },
+  transferSubmittedTitle: {
+    en: "Transfer Request Submitted!",
+    hi: "ट्रांसफर अनुरोध जमा हुआ!",
+    mr: "ट्रान्सफर विनंती सबमिट झाली!",
+  },
+  transferIdLabel: {
+    en: "Transfer ID",
+    hi: "ट्रांसफर आईडी",
+    mr: "ट्रान्सफर आयडी",
+  },
+  transferEtaValue: {
+    en: "15-20 business days",
+    hi: "15-20 कार्य दिवस",
+    mr: "15-20 कामकाजाचे दिवस",
+  },
 } as const;
 
 export type TranslationKey = keyof typeof translations;
