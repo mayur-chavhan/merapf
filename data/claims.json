@@ -1,0 +1,36 @@
+{
+  "activeClaims": [
+    {
+      "id": "CLM-2026-08-0042",
+      "type": "PF Advance (Medical)",
+      "amount": 162290,
+      "filedDate": "2026-08-24",
+      "status": "processing",
+      "stage": 3,
+      "totalStages": 6,
+      "stages": ["Filed", "Received", "Processing", "Approved", "Disbursing", "Settled"],
+      "eta": "2026-08-29",
+      "autoSettlement": true
+    }
+  ],
+  "pastClaims": [
+    {
+      "id": "CLM-2026-05-0118",
+      "type": "PF Advance (Education)",
+      "amount": 50000,
+      "filedDate": "2026-05-16",
+      "settledDate": "2026-05-20",
+      "status": "settled",
+      "settlementDays": 4
+    },
+    {
+      "id": "CLM-2025-11-0093",
+      "type": "Transfer",
+      "amount": 120000,
+      "filedDate": "2025-11-07",
+      "settledDate": "2025-11-15",
+      "status": "settled",
+      "settlementDays": 8
+    }
+  ]
+}
