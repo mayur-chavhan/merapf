@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 234 30% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 234 30% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 234 30% 12%;
+    --primary: 16 100% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 234 66% 30%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 220 15% 94%;
+    --muted-foreground: 220 10% 40%;
+    --accent: 16 100% 95%;
+    --accent-foreground: 234 66% 30%;
+    --success: 145 100% 39%;
+    --success-foreground: 0 0% 100%;
+    --warning: 42 100% 50%;
+    --warning-foreground: 234 30% 12%;
+    --destructive: 1 77% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 16 100% 60%;
+    --chart-1: 16 100% 60%;
+    --chart-2: 234 66% 30%;
+    --chart-3: 145 100% 39%;
+    --chart-4: 42 100% 50%;
+    --chart-5: 1 77% 55%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}

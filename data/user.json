@@ -1,0 +1,28 @@
+{
+  "uan": "100123456789",
+  "name": "Rajesh Kumar",
+  "nameHindi": "राजेश कुमार",
+  "dob": "1994-03-15",
+  "mobile": "+91****5678",
+  "email": "r****@gmail.com",
+  "currentEmployer": "Infosys Limited",
+  "previousEmployer": "TechMahindra Ltd",
+  "dateOfJoining": "2023-06-01",
+  "serviceYears": 3.2,
+  "kyc": {
+    "aadhaar": "verified",
+    "aadhaarNumber": "XXXX-XXXX-7890",
+    "pan": "verified",
+    "panNumber": "ABCDE1234F",
+    "bank": "verified",
+    "bankName": "HDFC Bank",
+    "bankAccount": "XXXX-XXXX-1234",
+    "mobile": "verified",
+    "email": "verified"
+  },
+  "nominee": {
+    "name": "Sunita Devi",
+    "relationship": "Spouse",
+    "updated": "2026-01-15"
+  }
+}
