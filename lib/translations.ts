@@ -487,6 +487,231 @@ const translations = {
     hi: "फिर से शुरू करें",
     mr: "पुन्हा सुरू करा",
   },
+  claimFileTitle: {
+    en: "File a Claim",
+    hi: "दावा दर्ज करें",
+    mr: "दावा दाखल करा",
+  },
+  stepLabel: {
+    en: "Step",
+    hi: "चरण",
+    mr: "टप्पा",
+  },
+  step1Title: {
+    en: "Confirm claim type",
+    hi: "दावे का प्रकार पुष्टि करें",
+    mr: "दाव्याचा प्रकार निश्चित करा",
+  },
+  claimTypeAutoSelected: {
+    en: "Selected based on your eligibility check",
+    hi: "आपकी पात्रता जांच के आधार पर चुना गया",
+    mr: "तुमच्या पात्रता तपासणीच्या आधारे निवडले",
+  },
+  changeLabel: {
+    en: "Change",
+    hi: "बदलें",
+    mr: "बदला",
+  },
+  claimTypePfAdvance: {
+    en: "PF Advance",
+    hi: "PF अग्रिम",
+    mr: "PF आगाऊ रक्कम",
+  },
+  claimTypeFullSettlement: {
+    en: "Full Settlement",
+    hi: "पूर्ण निपटान",
+    mr: "पूर्ण निपटारा",
+  },
+  claimTypePensionWithdrawal: {
+    en: "Pension Withdrawal",
+    hi: "पेंशन निकासी",
+    mr: "पेन्शन काढणे",
+  },
+  step2Title: {
+    en: "Verify your KYC details",
+    hi: "अपनी KYC जानकारी सत्यापित करें",
+    mr: "तुमची KYC माहिती सत्यापित करा",
+  },
+  kycAllVerified: {
+    en: "All KYC verified. You're good to go!",
+    hi: "सभी KYC सत्यापित हैं. आप आगे बढ़ सकते हैं!",
+    mr: "सर्व KYC सत्यापित आहे. तुम्ही पुढे जाऊ शकता!",
+  },
+  bankLabel: {
+    en: "Bank",
+    hi: "बैंक",
+    mr: "बँक",
+  },
+  aadhaarLabel: {
+    en: "Aadhaar",
+    hi: "आधार",
+    mr: "आधार",
+  },
+  panLabel: {
+    en: "PAN",
+    hi: "PAN",
+    mr: "PAN",
+  },
+  linkedBadge: {
+    en: "Linked",
+    hi: "लिंक्ड",
+    mr: "लिंक्ड",
+  },
+  step3Title: {
+    en: "Amount & purpose",
+    hi: "राशि और उद्देश्य",
+    mr: "रक्कम आणि उद्देश",
+  },
+  amountLabel: {
+    en: "Amount",
+    hi: "राशि",
+    mr: "रक्कम",
+  },
+  maxAmountLabel: {
+    en: "Max",
+    hi: "अधिकतम",
+    mr: "कमाल",
+  },
+  purposeLabel: {
+    en: "Purpose",
+    hi: "उद्देश्य",
+    mr: "उद्देश",
+  },
+  step4Title: {
+    en: "Review & submit",
+    hi: "समीक्षा करें और जमा करें",
+    mr: "आढावा घ्या आणि सबमिट करा",
+  },
+  summaryTypeLabel: {
+    en: "Type",
+    hi: "प्रकार",
+    mr: "प्रकार",
+  },
+  summaryEtaLabel: {
+    en: "Estimated Settlement",
+    hi: "अनुमानित निपटान",
+    mr: "अंदाजित निपटारा",
+  },
+  etaValue: {
+    en: "3-5 business days",
+    hi: "3-5 कार्य दिवस",
+    mr: "3-5 कामकाजाचे दिवस",
+  },
+  autoSettlementNote: {
+    en: "Auto-settlement for claims under ₹5 lakh",
+    hi: "₹5 लाख से कम दावों के लिए ऑटो-निपटान",
+    mr: "₹5 लाखांपेक्षा कमी दाव्यांसाठी ऑटो-निपटारा",
+  },
+  submitClaim: {
+    en: "Submit Claim",
+    hi: "दावा जमा करें",
+    mr: "दावा सबमिट करा",
+  },
+  continueButton: {
+    en: "Continue",
+    hi: "जारी रखें",
+    mr: "पुढे सुरू ठेवा",
+  },
+  claimSubmittedTitle: {
+    en: "Claim Submitted Successfully!",
+    hi: "दावा सफलतापूर्वक जमा हुआ!",
+    mr: "दावा यशस्वीरित्या सबमिट झाला!",
+  },
+  claimIdLabel: {
+    en: "Claim ID",
+    hi: "दावा आईडी",
+    mr: "दावा आयडी",
+  },
+  expectedSettlementLabel: {
+    en: "Expected settlement",
+    hi: "अपेक्षित निपटान",
+    mr: "अपेक्षित निपटारा",
+  },
+  notifyPromise: {
+    en: "We'll notify you when your claim is processed and the money is credited to your account.",
+    hi: "जब आपका दावा प्रोसेस हो जाएगा और पैसा आपके खाते में जमा हो जाएगा, तो हम आपको सूचित करेंगे.",
+    mr: "तुमचा दावा प्रक्रिया होऊन पैसे तुमच्या खात्यात जमा झाल्यावर आम्ही तुम्हाला सूचित करू.",
+  },
+  trackClaimButton: {
+    en: "Track This Claim",
+    hi: "इस दावे को ट्रैक करें",
+    mr: "हा दावा ट्रॅक करा",
+  },
+  backToDashboard: {
+    en: "Back to Dashboard",
+    hi: "डैशबोर्ड पर वापस जाएं",
+    mr: "डॅशबोर्डवर परत जा",
+  },
+  claimsTitle: {
+    en: "Your Claims",
+    hi: "आपके दावे",
+    mr: "तुमचे दावे",
+  },
+  claimsSubtitle: {
+    en: "Track the status of your PF claims",
+    hi: "अपने PF दावों की स्थिति ट्रैक करें",
+    mr: "तुमच्या PF दाव्यांची स्थिती ट्रॅक करा",
+  },
+  filterAll: {
+    en: "All",
+    hi: "सभी",
+    mr: "सर्व",
+  },
+  filterActive: {
+    en: "Active",
+    hi: "सक्रिय",
+    mr: "सक्रिय",
+  },
+  filterPast: {
+    en: "Past",
+    hi: "पिछले",
+    mr: "मागील",
+  },
+  activeClaimsHeading: {
+    en: "Active Claims",
+    hi: "सक्रिय दावे",
+    mr: "सक्रिय दावे",
+  },
+  pastClaimsHeading: {
+    en: "Past Claims",
+    hi: "पिछले दावे",
+    mr: "मागील दावे",
+  },
+  filedLabel: {
+    en: "Filed",
+    hi: "दर्ज किया गया",
+    mr: "दाखल केले",
+  },
+  settledLabel: {
+    en: "Settled",
+    hi: "निपटाया गया",
+    mr: "निकाली काढले",
+  },
+  viewDetails: {
+    en: "View Details",
+    hi: "विवरण देखें",
+    mr: "तपशील पहा",
+  },
+  downloadReceipt: {
+    en: "Download Receipt",
+    hi: "रसीद डाउनलोड करें",
+    mr: "पावती डाउनलोड करा",
+  },
+  noClaimsYet: {
+    en: "No claims yet",
+    hi: "अभी तक कोई दावा नहीं",
+    mr: "अद्याप कोणताही दावा नाही",
+  },
+  noClaimsSubtitle: {
+    en: "When you file a claim, you'll be able to track its progress here.",
+    hi: "जब आप कोई दावा दर्ज करेंगे, तो आप यहाँ इसकी प्रगति ट्रैक कर सकेंगे.",
+    mr: "तुम्ही दावा दाखल केल्यावर, तुम्ही इथे त्याची प्रगती ट्रॅक करू शकाल.",
+  },
+  fileClaimCta: {
+    en: "File a Claim",
+    hi: "दावा दर्ज करें",
+    mr: "दावा दाखल करा",
+  },
 } as const;
 
 export type TranslationKey = keyof typeof translations;

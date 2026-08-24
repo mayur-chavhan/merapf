@@ -314,7 +314,7 @@ export default function WithdrawCheckPage() {
                 <div className="mt-6 flex flex-col gap-2">
                   {result.eligible && (
                     <Button asChild className="min-h-[48px] w-full">
-                      <Link href="/claim/file">
+                      <Link href={`/claim/file?reason=${reason}&amount=${result.maxAmount}`}>
                         {t("startWithdrawal")} <ArrowRight className="h-4 w-4" />
                       </Link>
                     </Button>
