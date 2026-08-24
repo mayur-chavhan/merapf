@@ -75,6 +75,37 @@ const config: Config = {
         heading: ["1.5rem", { lineHeight: "2rem" }],
         display: ["2rem", { lineHeight: "2.5rem" }],
       },
+      animation: {
+        "fade-in": "fade-in 0.4s ease-out",
+        "slide-in-right": "slide-in-right 0.4s ease-out",
+        "pulse-glow": "pulse-glow 2s ease-in-out infinite",
+        "gradient-shift": "gradient-shift 8s ease infinite",
+      },
+      keyframes: {
+        "fade-in": {
+          "0%": { opacity: "0" },
+          "100%": { opacity: "1" },
+        },
+        "slide-in-right": {
+          "0%": { opacity: "0", transform: "translateX(20px)" },
+          "100%": { opacity: "1", transform: "translateX(0)" },
+        },
+        "pulse-glow": {
+          "0%, 100%": { boxShadow: "0 0 20px -5px hsl(var(--primary) / 0.4)" },
+          "50%": { boxShadow: "0 0 40px -5px hsl(var(--primary) / 0.6)" },
+        },
+        "gradient-shift": {
+          "0%": { backgroundPosition: "0% 50%" },
+          "50%": { backgroundPosition: "100% 50%" },
+          "100%": { backgroundPosition: "0% 50%" },
+        },
+      },
+      boxShadow: {
+        glow: "0 0 30px -5px hsl(var(--primary) / 0.4), 0 4px 20px -4px hsl(var(--primary) / 0.1)",
+        "glow-green": "0 0 30px -5px hsl(var(--success) / 0.4), 0 4px 20px -4px hsl(var(--success) / 0.1)",
+        "glow-primary": "0 0 30px -5px hsl(var(--primary) / 0.4), 0 4px 20px -4px hsl(var(--primary) / 0.1)",
+        "card-lg": "0 10px 40px -10px hsl(var(--primary) / 0.25), 0 4px 20px -4px hsl(var(--primary) / 0.1)",
+      },
     },
   },
   plugins: [require("tailwindcss-animate")],

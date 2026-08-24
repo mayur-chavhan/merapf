@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { motion } from "framer-motion";
+import { ShieldCheck } from "lucide-react";
 import { useAuth, useLanguage } from "@/app/providers";
 import { LanguageToggle } from "@/components/language-toggle";
 import { Button } from "@/components/ui/button";
@@ -26,7 +27,8 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="flex min-h-screen flex-col bg-gradient-to-b from-primary/10 via-background to-secondary/10 px-4 py-6">
+    <div className="relative flex min-h-screen flex-col bg-login-pattern px-4 py-6">
+      <div className="absolute inset-0 bg-gradient-animated -z-10" aria-hidden="true" />
       <div className="flex justify-end">
         <LanguageToggle />
       </div>
@@ -38,12 +40,15 @@ export default function LoginPage() {
         className="mx-auto flex w-full max-w-sm flex-1 flex-col justify-center gap-6"
       >
         <div className="text-center">
+          <div className="mx-auto mb-4 flex h-14 w-14 items-center justify-center rounded-2xl bg-primary/10">
+            <ShieldCheck className="h-7 w-7 text-primary" />
+          </div>
           <h1 className="text-display font-bold text-primary">{t("appName")}</h1>
           <p className="mt-2 text-body text-muted-foreground">{t("tagline")}</p>
         </div>
 
-        <Card>
-          <CardContent className="flex flex-col gap-4 pt-6">
+        <Card className="shadow-card-lg border-none">
+          <CardContent className="flex flex-col gap-4 pt-6 px-6">
             <div className="flex flex-col gap-1.5">
               <label htmlFor="uan" className="text-small font-medium">
                 {t("uanLabel")}
