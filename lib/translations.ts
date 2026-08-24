@@ -882,6 +882,216 @@ const translations = {
     hi: "15-20 कार्य दिवस",
     mr: "15-20 कामकाजाचे दिवस",
   },
+  insuranceTitle: {
+    en: "EDLI Insurance",
+    hi: "EDLI बीमा",
+    mr: "EDLI विमा",
+  },
+  insuranceHeroTag: {
+    en: "Free. No premiums. Auto-active.",
+    hi: "मुफ़्त. कोई प्रीमियम नहीं. अपने आप सक्रिय.",
+    mr: "मोफत. प्रीमियम नाही. आपोआप सक्रिय.",
+  },
+  insuranceCoverageNote: {
+    en: "As long as your employer contributes to EPF, you are covered.",
+    hi: "जब तक आपका नियोक्ता EPF में योगदान करता है, आप कवर हैं.",
+    mr: "जोपर्यंत तुमचा नियोक्ता EPF मध्ये योगदान देतो, तोपर्यंत तुम्ही कव्हर आहात.",
+  },
+  insuranceComparison: {
+    en: "More than most term plans that charge ₹3,000-5,000/year!",
+    hi: "ज़्यादातर टर्म प्लान से बेहतर, जो ₹3,000-5,000/साल लेते हैं!",
+    mr: "बहुतांश टर्म प्लॅन्सपेक्षा जास्त, जे ₹3,000-5,000/वर्ष आकारतात!",
+  },
+  nomineeCardTitle: {
+    en: "Your Nominee",
+    hi: "आपका नॉमिनी",
+    mr: "तुमचा नॉमिनी",
+  },
+  nomineeRelationLabel: {
+    en: "Relationship",
+    hi: "रिश्ता",
+    mr: "नाते",
+  },
+  nomineeUpdatedLabel: {
+    en: "Last updated",
+    hi: "आख़िरी बार अपडेट",
+    mr: "शेवटचे अपडेट",
+  },
+  updateNominee: {
+    en: "Update Nominee",
+    hi: "नॉमिनी अपडेट करें",
+    mr: "नॉमिनी अपडेट करा",
+  },
+  addNominee: {
+    en: "Add Nominee",
+    hi: "नॉमिनी जोड़ें",
+    mr: "नॉमिनी जोडा",
+  },
+  howToClaimTitle: {
+    en: "How to Claim (in case of death)",
+    hi: "दावा कैसे करें (मृत्यु की स्थिति में)",
+    mr: "दावा कसा करावा (मृत्यूच्या स्थितीत)",
+  },
+  claimItemEpfTitle: {
+    en: "EPF Balance",
+    hi: "EPF शेष राशि",
+    mr: "EPF शिल्लक",
+  },
+  claimItemEpfDesc: {
+    en: "Full accumulated PF balance is paid to the nominee",
+    hi: "पूरा जमा PF शेष नॉमिनी को दिया जाता है",
+    mr: "संपूर्ण जमा PF शिल्लक नॉमिनीला दिली जाते",
+  },
+  claimItemEdliTitle: {
+    en: "EDLI Payout — up to ₹7,00,000",
+    hi: "EDLI भुगतान — ₹7,00,000 तक",
+    mr: "EDLI पेआउट — ₹7,00,000 पर्यंत",
+  },
+  claimItemEdliDesc: {
+    en: "Free life insurance amount paid on top of PF balance",
+    hi: "PF शेष के अलावा मुफ़्त जीवन बीमा राशि",
+    mr: "PF शिल्लकीव्यतिरिक्त मोफत जीवन विमा रक्कम",
+  },
+  claimItemPensionTitle: {
+    en: "Monthly Family Pension (if 10+ years service)",
+    hi: "मासिक पारिवारिक पेंशन (यदि 10+ वर्ष सेवा)",
+    mr: "मासिक कौटुंबिक पेन्शन (जर 10+ वर्षे सेवा असेल तर)",
+  },
+  claimItemPensionDesc: {
+    en: "Spouse and children receive monthly pension under EPS",
+    hi: "जीवनसाथी और बच्चों को EPS के तहत मासिक पेंशन मिलती है",
+    mr: "जोडीदार आणि मुलांना EPS अंतर्गत मासिक पेन्शन मिळते",
+  },
+  requiredDocumentsTitle: {
+    en: "Required Documents",
+    hi: "आवश्यक दस्तावेज़",
+    mr: "आवश्यक कागदपत्रे",
+  },
+  docDeathCertificate: {
+    en: "Death certificate (original + copy)",
+    hi: "मृत्यु प्रमाण पत्र (मूल + प्रति)",
+    mr: "मृत्यू प्रमाणपत्र (मूळ + प्रत)",
+  },
+  docNomineeId: {
+    en: "Nominee's ID & bank account proof",
+    hi: "नॉमिनी का पहचान पत्र और बैंक खाता प्रमाण",
+    mr: "नॉमिनीचा ओळखपत्र आणि बँक खाते पुरावा",
+  },
+  docSuccessionCertificate: {
+    en: "Succession certificate (if no nominee registered)",
+    hi: "उत्तराधिकार प्रमाण पत्र (यदि कोई नॉमिनी पंजीकृत नहीं है)",
+    mr: "वारसा प्रमाणपत्र (नॉमिनी नोंदणीकृत नसल्यास)",
+  },
+  docFormsFilled: {
+    en: "Form 20, Form 5IF, Form 10D (filled by nominee)",
+    hi: "फॉर्म 20, फॉर्म 5IF, फॉर्म 10D (नॉमिनी द्वारा भरा गया)",
+    mr: "फॉर्म 20, फॉर्म 5IF, फॉर्म 10D (नॉमिनीने भरलेला)",
+  },
+  downloadFamilyInfo: {
+    en: "Download Info for Family (PDF)",
+    hi: "परिवार के लिए जानकारी डाउनलोड करें (PDF)",
+    mr: "कुटुंबासाठी माहिती डाउनलोड करा (PDF)",
+  },
+  insuranceAiTip: {
+    en: "Share this page with your family — they'll know exactly what to claim and how, without hunting for information when it matters most.",
+    hi: "इस पेज को अपने परिवार के साथ शेयर करें — उन्हें पता होगा कि क्या और कैसे दावा करना है, ज़रूरत के समय जानकारी ढूंढने की परेशानी नहीं होगी.",
+    mr: "हे पान तुमच्या कुटुंबासोबत शेअर करा — त्यांना नक्की काय आणि कसा दावा करायचा हे कळेल, गरजेच्या वेळी माहिती शोधावी लागणार नाही.",
+  },
+  helpTitle: {
+    en: "AI Help Assistant",
+    hi: "AI सहायता सहायक",
+    mr: "AI मदत सहाय्यक",
+  },
+  helpSubtitle: {
+    en: "Ask anything about your PF, pension, or insurance",
+    hi: "अपने PF, पेंशन या बीमा के बारे में कुछ भी पूछें",
+    mr: "तुमच्या PF, पेन्शन किंवा विम्याबद्दल काहीही विचारा",
+  },
+  chatPlaceholder: {
+    en: "Type your question...",
+    hi: "अपना सवाल लिखें...",
+    mr: "तुमचा प्रश्न लिहा...",
+  },
+  chatSend: {
+    en: "Send",
+    hi: "भेजें",
+    mr: "पाठवा",
+  },
+  chatWelcome: {
+    en: "Namaste! I'm your MeraPF AI assistant. Ask me anything about PF, pension, or EDLI insurance.",
+    hi: "नमस्ते! मैं आपका MeraPF AI सहायक हूं. PF, पेंशन या EDLI बीमा के बारे में मुझसे कुछ भी पूछें.",
+    mr: "नमस्कार! मी तुमचा MeraPF AI सहाय्यक आहे. PF, पेन्शन किंवा EDLI विम्याबद्दल मला काहीही विचारा.",
+  },
+  quickQuestionsTitle: {
+    en: "Common Questions",
+    hi: "सामान्य प्रश्न",
+    mr: "सामान्य प्रश्न",
+  },
+  qqEpfVsEps: {
+    en: "What's the difference between EPF and EPS?",
+    hi: "EPF और EPS में क्या फ़र्क़ है?",
+    mr: "EPF आणि EPS मध्ये काय फरक आहे?",
+  },
+  qqWithdraw: {
+    en: "How do I withdraw my PF?",
+    hi: "मैं अपना PF कैसे निकालूं?",
+    mr: "मी माझा PF कसा काढू?",
+  },
+  qqEdli: {
+    en: "What is EDLI insurance?",
+    hi: "EDLI बीमा क्या है?",
+    mr: "EDLI विमा म्हणजे काय?",
+  },
+  qqTransfer: {
+    en: "How do I transfer PF when I change jobs?",
+    hi: "नौकरी बदलने पर मैं PF कैसे ट्रांसफर करूं?",
+    mr: "नोकरी बदलताना मी PF कसा ट्रान्सफर करू?",
+  },
+  qqPension: {
+    en: "How is my monthly pension calculated?",
+    hi: "मेरी मासिक पेंशन की गणना कैसे होती है?",
+    mr: "माझी मासिक पेन्शन कशी मोजली जाते?",
+  },
+  qqClaimStatus: {
+    en: "How do I check my claim status?",
+    hi: "मैं अपने दावे की स्थिति कैसे जांचूं?",
+    mr: "मी माझ्या दाव्याची स्थिती कशी तपासू?",
+  },
+  qqInterest: {
+    en: "How much interest does my PF earn?",
+    hi: "मेरे PF पर कितना ब्याज मिलता है?",
+    mr: "माझ्या PF वर किती व्याज मिळते?",
+  },
+  qqNominee: {
+    en: "How do I update my nominee details?",
+    hi: "मैं अपने नॉमिनी की जानकारी कैसे अपडेट करूं?",
+    mr: "मी माझ्या नॉमिनीची माहिती कशी अपडेट करू?",
+  },
+  needMoreHelpTitle: {
+    en: "Need more help?",
+    hi: "और मदद चाहिए?",
+    mr: "अजून मदत हवी?",
+  },
+  escalateGrievance: {
+    en: "File Grievance",
+    hi: "शिकायत दर्ज करें",
+    mr: "तक्रार नोंदवा",
+  },
+  escalateOffice: {
+    en: "Find EPFO Office",
+    hi: "EPFO कार्यालय खोजें",
+    mr: "EPFO कार्यालय शोधा",
+  },
+  escalateCall: {
+    en: "Call 1800-118-005",
+    hi: "1800-118-005 पर कॉल करें",
+    mr: "1800-118-005 वर कॉल करा",
+  },
+  chatError: {
+    en: "Sorry, I couldn't respond right now. Please try again.",
+    hi: "क्षमा करें, मैं अभी जवाब नहीं दे सका. कृपया फिर से प्रयास करें.",
+    mr: "क्षमस्व, मी आत्ता उत्तर देऊ शकलो नाही. कृपया पुन्हा प्रयत्न करा.",
+  },
 } as const;
 
 export type TranslationKey = keyof typeof translations;
