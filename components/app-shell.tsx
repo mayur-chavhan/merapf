@@ -111,7 +111,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 pb-24 md:pb-6">{children}</main>
 
-      <footer className="ux4g-footer-wrapper ux4g-footer-primary hidden md:block">
+      {/* ux4g-footer-primary reads --ux4g-bg-primary-strong (our saffron
+          override) — too loud for a footer. bg-secondary (navy) keeps the
+          "trust" role from docs/adr/002's color mapping; ux4g-footer-wrapper
+          still supplies UX4G's spacing/structure. */}
+      <footer className="ux4g-footer-wrapper hidden bg-secondary text-secondary-foreground md:block">
         <div className="ux4g-footer-row mx-auto max-w-5xl px-4 py-3 text-caption">
           <p>MeraPF — {t("footerDisclaimer")}</p>
         </div>

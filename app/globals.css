@@ -7,8 +7,36 @@
    Devanagari already loaded via next/font in app/layout.tsx. Repoint UX4G's
    font tokens here instead of letting them fall through to generic sans-serif. */
 :root {
-  --ux4g-font-family-base: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif;
-  --ux4g-font-family-display: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif;
+  --ux4g-font-family-base: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif !important;
+  --ux4g-font-family-display: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif !important;
+}
+
+/* UX4G's ux4g-btn-primary / ux4g-tag-filled-primary / breadcrumb active-link /
+   nav tonal-active states etc. all derive from --ux4g-color-primary-{50..950},
+   which ships as UX4G's own stock indigo (#6a4eff), completely independent of
+   Tailwind's --primary. Without this override every "primary" UX4G component
+   renders in UX4G's violet instead of the India Saffron this project chose
+   (docs/adr/002) — found via live browser check on the Insurance page's
+   "Download Info for Family" button rendering indigo instead of saffron.
+   Ramp built around #FF9933 at the 600 step, since UX4G's own components read
+   600 for their "default" filled/text appearance (verified in the vendor CSS). */
+/* !important is required here: Next.js injects this file's compiled output
+   BEFORE the manually-linked ux4g.purged.css in the final <head> order
+   regardless of JSX source order (verified empirically — without !important
+   these custom properties measured as still UX4G's stock values), so a plain
+   :root redeclaration loses the cascade tie. */
+:root {
+  --ux4g-color-primary-50: #fff8f0 !important;
+  --ux4g-color-primary-100: #ffedd9 !important;
+  --ux4g-color-primary-200: #ffd9ad !important;
+  --ux4g-color-primary-300: #ffc280 !important;
+  --ux4g-color-primary-400: #ffad59 !important;
+  --ux4g-color-primary-500: #ffa347 !important;
+  --ux4g-color-primary-600: #ff9933 !important;
+  --ux4g-color-primary-700: #e67a00 !important;
+  --ux4g-color-primary-800: #b35f00 !important;
+  --ux4g-color-primary-900: #804500 !important;
+  --ux4g-color-primary-950: #4d2a00 !important;
 }
 
 @layer utilities {

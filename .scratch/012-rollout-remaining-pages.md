@@ -23,3 +23,7 @@ No functional changes — withdrawal rules, claim flow, pension calc formulas, m
 ## Blocked by
 
 #011 (signed-off reference implementation)
+
+## Result
+
+Done, 2026-08-25 — but via a different (cheaper, more consistent) mechanism than planned. Instead of rewriting each of the 8 remaining pages individually via `design-html`, restyled the 3 shared components every page already routes through: `components/ui/button.tsx` and `components/ui/badge.tsx` now emit real `ux4g-btn-*`/`ux4g-tag-*` classes (same prop API, zero call-site changes needed), and `components/app-shell.tsx` (from #011) already covers every page's shell. Found and fixed a third integration bug in the process — UX4G's own components read an independent `--ux4g-color-primary-*` token scale (not Tailwind's `--primary`), so real `ux4g-btn-primary` buttons were rendering UX4G's stock indigo instead of saffron until overridden with `!important`. Also found emoji living outside `app/**/*.tsx` (in `lib/withdrawal-rules.ts`) that the earlier sweep missed — fixed, now uses lucide icons via a new shared `components/duotone-icon.tsx`. Full writeup in `docs/adr/002-ux4g-redesign-direction.md`'s third addendum. Verified live across 8 of 9 pages via Playwright screenshots; Transfer shares the same verified shared components but wasn't individually screenshotted.

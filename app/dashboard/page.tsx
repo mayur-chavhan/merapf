@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { useAuth, useLanguage } from "@/app/providers";
 import { AppShell } from "@/components/app-shell";
+import { DuotoneIcon } from "@/components/duotone-icon";
 import { Card } from "@/components/ui/card";
 import type { TranslationKey } from "@/lib/translations";
 import passbook from "@/data/passbook.json";
@@ -60,19 +61,6 @@ const QUICK_ACTIONS: { labelKey: TranslationKey; icon: LucideIcon; href: string 
   { labelKey: "navHelp", icon: HelpCircle, href: "/help" },
 ];
 
-/**
- * Two-layer ("duotone") icon treatment for quick actions — the Guided
- * Journey direction's icon signature (.scratch/010), distinct from UX4G's
- * own flat Outlined icon font used in structural nav.
- */
-function DuotoneIcon({ icon: Icon }: { icon: LucideIcon }) {
-  return (
-    <span className="relative flex h-6 w-6 items-center justify-center">
-      <Icon className="absolute h-6 w-6 text-primary/25" strokeWidth={2} />
-      <Icon className="relative h-[18px] w-[18px] text-primary" strokeWidth={2.25} />
-    </span>
-  );
-}
 
 const TIP_KEYS: TranslationKey[] = ["tipEdli", "tipTransfer", "tipInterest"];
 const TIP_INTERVAL_MS = 6000;
