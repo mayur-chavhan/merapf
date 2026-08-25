@@ -1,5 +1,17 @@
 // EPFO 2026 withdrawal rules (13 provisions merged into 3 categories — see CONTEXT.md).
 
+import {
+  HeartPulse,
+  Heart,
+  GraduationCap,
+  Home,
+  Wrench,
+  Briefcase,
+  Building2,
+  HelpCircle,
+  type LucideIcon,
+} from "lucide-react";
+
 export type WithdrawalReason =
   | "medical"
   | "marriage"
@@ -11,16 +23,16 @@ export type WithdrawalReason =
   | "fullWithdrawal"
   | "special";
 
-export const REASON_META: { id: WithdrawalReason; emoji: string }[] = [
-  { id: "medical", emoji: "🏥" },
-  { id: "marriage", emoji: "💍" },
-  { id: "education", emoji: "📚" },
-  { id: "house", emoji: "🏠" },
-  { id: "homeLoan", emoji: "🏠" },
-  { id: "renovation", emoji: "🔧" },
-  { id: "unemployed", emoji: "💼" },
-  { id: "fullWithdrawal", emoji: "🏦" },
-  { id: "special", emoji: "❓" },
+export const REASON_META: { id: WithdrawalReason; icon: LucideIcon }[] = [
+  { id: "medical", icon: HeartPulse },
+  { id: "marriage", icon: Heart },
+  { id: "education", icon: GraduationCap },
+  { id: "house", icon: Home },
+  { id: "homeLoan", icon: Home },
+  { id: "renovation", icon: Wrench },
+  { id: "unemployed", icon: Briefcase },
+  { id: "fullWithdrawal", icon: Building2 },
+  { id: "special", icon: HelpCircle },
 ];
 
 export interface WithdrawalInput {

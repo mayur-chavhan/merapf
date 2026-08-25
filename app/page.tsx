@@ -27,7 +27,7 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="relative flex min-h-screen flex-col bg-login-pattern px-4 py-6">
+    <div className="relative flex min-h-screen flex-col bg-login-mesh px-4 py-6">
       <div className="absolute inset-0 bg-gradient-animated -z-10" aria-hidden="true" />
       <div className="flex justify-end">
         <LanguageToggle />

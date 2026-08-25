@@ -1,9 +1,14 @@
-export type Lang = "hi" | "en" | "mr";
+export type Lang = "hi" | "en" | "mr" | "ta" | "te" | "bn" | "gu" | "kn";
 
 export const languages: { code: Lang; label: string }[] = [
   { code: "hi", label: "हिंदी" },
   { code: "en", label: "English" },
   { code: "mr", label: "मराठी" },
+  { code: "ta", label: "தமிழ்" },
+  { code: "te", label: "తెలుగు" },
+  { code: "bn", label: "বাংলা" },
+  { code: "gu", label: "ગુજરાતી" },
+  { code: "kn", label: "ಕನ್ನಡ" },
 ];
 
 const translations = {
@@ -11,11 +16,21 @@ const translations = {
     en: "Your PF. Your Pension. Your Insurance. One App.",
     hi: "आपका PF. आपकी पेंशन. आपका बीमा. एक ऐप.",
     mr: "तुमचा PF. तुमची पेन्शन. तुमचा विमा. एक अ‍ॅप.",
+    ta: "உங்கள் PF. உங்கள் ஓய்வூதியம். உங்கள் காப்பீடு. ஒரே செயலி.",
+    te: "మీ PF. మీ పింఛను. మీ బీమా. ఒకే యాప్.",
+    bn: "আপনার PF. আপনার পেনশন. আপনার বীমা. একটি অ্যাপ.",
+    gu: "તમારું PF. તમારું પેન્શન. તમારો વીમો. એક એપ.",
+    kn: "ನಿಮ್ಮ PF. ನಿಮ್ಮ ಪಿಂಚಣಿ. ನಿಮ್ಮ ವಿಮೆ. ಒಂದೇ ಆ್ಯಪ್.",
   },
   appName: {
     en: "MeraPF",
     hi: "मेरा PF",
     mr: "माझा PF",
+    ta: "எனது PF",
+    te: "నా PF",
+    bn: "আমার PF",
+    gu: "મારું PF",
+    kn: "ನನ್ನ PF",
   },
   uanLabel: {
     en: "UAN Number",
@@ -61,6 +76,11 @@ const translations = {
     en: "Welcome back",
     hi: "नमस्ते",
     mr: "नमस्कार",
+    ta: "மீண்டும் வரவேற்கிறோம்",
+    te: "తిరిగి స్వాగతం",
+    bn: "আবার স্বাগতম",
+    gu: "ફરી સ્વાગત છે",
+    kn: "ಮತ್ತೆ ಸ್ವಾಗತ",
   },
   welcomeDashboard: {
     en: "Welcome to MeraPF",
@@ -76,21 +96,56 @@ const translations = {
     en: "Dashboard",
     hi: "डैशबोर्ड",
     mr: "डॅशबोर्ड",
+    ta: "டாஷ்போர்டு",
+    te: "డాష్‌బోర్డ్",
+    bn: "ড্যাশবোর্ড",
+    gu: "ડેશબોર્ડ",
+    kn: "ಡ್ಯಾಶ್‌ಬೋರ್ಡ್",
   },
   navPassbook: {
     en: "Passbook",
     hi: "पासबुक",
     mr: "पासबुक",
+    ta: "பாஸ்புக்",
+    te: "పాస్‌బుక్",
+    bn: "পাসবুক",
+    gu: "પાસબુક",
+    kn: "ಪಾಸ್‌ಬುಕ್",
   },
   navClaims: {
     en: "Claims",
     hi: "दावे",
     mr: "दावे",
+    ta: "கோரிக்கைகள்",
+    te: "క్లెయిమ్‌లు",
+    bn: "দাবি",
+    gu: "દાવાઓ",
+    kn: "ಕ್ಲೈಮ್‌ಗಳು",
   },
   navHelp: {
     en: "Help",
     hi: "सहायता",
     mr: "मदत",
+    ta: "உதவி",
+    te: "సహాయం",
+    bn: "সাহায্য",
+    gu: "મદદ",
+    kn: "ಸಹಾಯ",
+  },
+  navMore: {
+    en: "More",
+    hi: "अधिक",
+    mr: "अधिक",
+  },
+  settingsLabel: {
+    en: "Settings",
+    hi: "सेटिंग्स",
+    mr: "सेटिंग्ज",
+  },
+  languageLabel: {
+    en: "Language",
+    hi: "भाषा",
+    mr: "भाषा",
   },
   logout: {
     en: "Logout",
@@ -1097,5 +1152,6 @@ const translations = {
 export type TranslationKey = keyof typeof translations;
 
 export function translate(key: TranslationKey, lang: Lang): string {
-  return translations[key][lang];
+  const entry = translations[key] as Partial<Record<Lang, string>>;
+  return entry[lang] ?? entry.en ?? "";
 }

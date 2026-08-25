@@ -36,6 +36,7 @@
       "tailwind.config.ts"
     ],
     "document": [
+      ".graphify/GRAPH_REPORT.md",
       ".scratch/001-project-skeleton-and-login.md",
       ".scratch/002-dashboard-with-balance-and-schemes.md",
       ".scratch/003-passbook-with-charts.md",
@@ -51,21 +52,22 @@
       "docs/agents/domain.md",
       "docs/agents/issue-tracker.md",
       "docs/agents/triage-labels.md",
-      "specs/openspec.md"
+      "specs/openspec.md",
+      "specs/ui-redesign-spec.md"
     ],
     "paper": [],
     "image": [],
     "video": []
   },
-  "total_files": 49,
-  "total_words": 30654,
+  "total_files": 51,
+  "total_words": 32381,
   "needs_graph": false,
-  "warning": "Corpus is ~30,654 words - fits in a single context window. You may not need a graph.",
+  "warning": "Corpus is ~32,381 words - fits in a single context window. You may not need a graph.",
   "skipped_sensitive": [],
-  "graphifyignore_patterns": 21,
+  "graphifyignore_patterns": 25,
   "git": {
     "source_owner": "git",
-    "source_hash": "5b3b2b10a9ddbc01b201ad7f9236bbd5b0817c30",
+    "source_hash": "58cc149d4a802ab40fddcee2ff0262f4e4f7316f",
     "branches": [
       "feature/001-project-skeleton-login",
       "feature/002-dashboard",
@@ -75,7 +77,8 @@
       "feature/007-pension-transfer",
       "feature/008-edli-chatbot",
       "main",
-      "polish/ui-animations-design"
+      "polish/ui-animations-design",
+      "polish/ui-redesign"
     ],
     "max_commits": 200,
     "active_within_days": 30
@@ -86,11 +89,11 @@
     "source": "default-auto",
     "root": ".",
     "git_root": ".",
-    "head": "5b3b2b10a9ddbc01b201ad7f9236bbd5b0817c30",
-    "candidate_count": 60,
-    "included_count": 49,
-    "excluded_untracked_count": 0,
-    "excluded_ignored_count": 32264,
+    "head": "58cc149d4a802ab40fddcee2ff0262f4e4f7316f",
+    "candidate_count": 67,
+    "included_count": 51,
+    "excluded_untracked_count": 9,
+    "excluded_ignored_count": 32300,
     "excluded_sensitive_count": 0,
     "missing_committed_count": 0,
     "warnings": [],

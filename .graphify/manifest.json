@@ -194,5 +194,13 @@
   "specs/openspec.md": {
     "mtime": 1787596349145.164,
     "hash": "1df36a2578aa7fc2e8049521e8f3ae62"
+  },
+  ".graphify/GRAPH_REPORT.md": {
+    "mtime": 1787600873947.5608,
+    "hash": "4e71da893b33823eddc7fcfe3e13cfe0"
+  },
+  "specs/ui-redesign-spec.md": {
+    "mtime": 1787634285536.9883,
+    "hash": "a908c58237b8da23cfda75f69a6a0cf7"
   }
 }
