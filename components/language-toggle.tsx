@@ -11,7 +11,7 @@ export function LanguageToggle() {
     <div
       role="radiogroup"
       aria-label="Select language"
-      className="flex items-center gap-1 rounded-full bg-muted p-1"
+      className="flex items-center gap-0.5 rounded-full bg-muted p-0.5 sm:gap-1 sm:p-1"
     >
       {languages.map((l) => (
         <button
@@ -21,7 +21,7 @@ export function LanguageToggle() {
           aria-checked={lang === l.code}
           onClick={() => setLang(l.code)}
           className={cn(
-            "rounded-full px-3 py-1.5 text-small font-medium transition-colors min-h-[36px]",
+            "min-h-[32px] rounded-full px-1.5 py-1 text-caption font-medium transition-colors sm:min-h-[36px] sm:px-3 sm:py-1.5 sm:text-small",
             lang === l.code
               ? "bg-primary text-primary-foreground"
               : "text-muted-foreground hover:text-foreground"

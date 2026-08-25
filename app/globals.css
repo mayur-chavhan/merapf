@@ -2,6 +2,63 @@
 @tailwind components;
 @tailwind utilities;
 
+/* The purge script (scripts/purge-ux4g-css.mjs) drops UX4G's own "Noto Sans" /
+   "Noto Sans Display" @font-face blocks — redundant with the Inter + Noto Sans
+   Devanagari already loaded via next/font in app/layout.tsx. Repoint UX4G's
+   font tokens here instead of letting them fall through to generic sans-serif. */
+:root {
+  --ux4g-font-family-base: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif !important;
+  --ux4g-font-family-display: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif !important;
+}
+
+/* UX4G's ux4g-btn-primary / ux4g-tag-filled-primary / breadcrumb active-link /
+   nav tonal-active states etc. all derive from --ux4g-color-primary-{50..950},
+   which ships as UX4G's own stock indigo (#6a4eff), completely independent of
+   Tailwind's --primary. Without this override every "primary" UX4G component
+   renders in UX4G's violet instead of this project's brand blue — found via
+   live browser check on the Insurance page's "Download Info for Family"
+   button rendering indigo instead of the intended brand color.
+   Ramp built around #1877F2 (Facebook blue) at the 600 step, since UX4G's own
+   components read 600 for their "default" filled/text appearance, and 300 for
+   dark-mode text/links (verified in the vendor CSS — its own dark theme
+   already redirects to this same scale, so it needs no separate dark values). */
+/* !important is required here: Next.js injects this file's compiled output
+   BEFORE the manually-linked ux4g.purged.css in the final <head> order
+   regardless of JSX source order (verified empirically — without !important
+   these custom properties measured as still UX4G's stock values), so a plain
+   :root redeclaration loses the cascade tie. */
+:root {
+  --ux4g-color-primary-50: #eaf2fe !important;
+  --ux4g-color-primary-100: #d3e6fd !important;
+  --ux4g-color-primary-200: #a6ccfb !important;
+  --ux4g-color-primary-300: #79b3f9 !important;
+  --ux4g-color-primary-400: #4d99f6 !important;
+  --ux4g-color-primary-500: #337ff4 !important;
+  --ux4g-color-primary-600: #1877f2 !important;
+  --ux4g-color-primary-700: #135fc2 !important;
+  --ux4g-color-primary-800: #0f4791 !important;
+  --ux4g-color-primary-900: #0a2f61 !important;
+  --ux4g-color-primary-950: #051730 !important;
+}
+
+/* Vendor bug, not ours: ux4g.css ships a comma-grouped selector —
+   `.ux4g-icon-outlined, .ux4g-topbar__group .ux4g-topbar__iconbtn
+   .ux4g-icon-outlined, ... { color: var(--ux4g-text-neutral-inverse) }` —
+   where the bare, unscoped `.ux4g-icon-outlined` is grouped in with several
+   topbar-specific selectors that were clearly meant to be scoped. That makes
+   every icon in the app inherit a "topbar inverse" color instead of the
+   sensible `color: var(--ux4g-icon-color, inherit)` from the base rule two
+   declarations earlier in the same file. In light mode this happened to read
+   as a plausible dark-ish gray; in dark mode --ux4g-text-neutral-inverse
+   resolves to a near-black, making every ux4g-icon-outlined icon (nav,
+   breadcrumb, icon buttons) nearly invisible — found via computed-style
+   inspection, not visible from a light-mode screenshot alone. We don't use
+   UX4G's topbar/application-submission components this rule was meant for,
+   so it's safe to force icons back to inherit their container's color. */
+.ux4g-icon-outlined {
+  color: inherit !important;
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;
@@ -23,6 +80,43 @@
   }
   .shadow-glow-primary {
     box-shadow: 0 0 30px -5px hsl(var(--primary) / 0.4), 0 4px 20px -4px hsl(var(--primary) / 0.1);
+  }
+
+  /* "Guided Journey" dashboard motif (docs/adr/002, .scratch/010 approved
+     direction) — a stepped saffron→white→success connector, the recurring
+     tricolor motif standing in for the app's "AI guides every decision"
+     philosophy rather than a literal flag stripe. Deliberately hardcoded to
+     actual saffron (#FF9933) rather than hsl(var(--primary)): once --primary
+     became Facebook blue, following it would turn this into a blue→white→
+     green gradient that no longer reads as anything — this motif is meant to
+     stay tricolor regardless of whatever the brand color is. */
+  .journey-path {
+    position: relative;
+    padding-left: 1.75rem;
+  }
+  .journey-path::before {
+    content: "";
+    position: absolute;
+    left: 0.625rem;
+    top: 0.75rem;
+    bottom: 0.75rem;
+    width: 3px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #ff9933 0%, #fff 50%, hsl(var(--success)) 100%);
+  }
+  .journey-step {
+    position: relative;
+  }
+  .journey-step::before {
+    content: "";
+    position: absolute;
+    left: -1.75rem;
+    top: 0.875rem;
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 999px;
+    background: hsl(var(--card));
+    border: 3px solid #ff9933;
   }
 }
 
@@ -55,13 +149,13 @@
     --card-foreground: 234 30% 12%;
     --popover: 0 0% 100%;
     --popover-foreground: 234 30% 12%;
-    --primary: 16 100% 60%;
+    --primary: 214 89% 52%;
     --primary-foreground: 0 0% 100%;
     --secondary: 234 66% 30%;
     --secondary-foreground: 0 0% 100%;
     --muted: 220 15% 94%;
     --muted-foreground: 220 10% 40%;
-    --accent: 16 100% 95%;
+    --accent: 214 89% 95%;
     --accent-foreground: 234 66% 30%;
     --success: 145 100% 39%;
     --success-foreground: 0 0% 100%;
@@ -71,13 +165,50 @@
     --destructive-foreground: 0 0% 100%;
     --border: 220 15% 88%;
     --input: 220 15% 88%;
-    --ring: 16 100% 60%;
-    --chart-1: 16 100% 60%;
+    --ring: 214 89% 52%;
+    --chart-1: 214 89% 52%;
     --chart-2: 234 66% 30%;
     --chart-3: 145 100% 39%;
     --chart-4: 42 100% 50%;
     --chart-5: 1 77% 55%;
     --radius: 0.75rem;
+  }
+
+  /* Dark mode — toggled via the .dark class (tailwind.config.ts darkMode:
+     ["class"]) by components/theme-toggle.tsx, which also sets
+     data-theme="dark" on <html> for UX4G's own dark tokens (see the
+     :root[data-theme=dark] block UX4G ships — it already redirects to
+     lighter steps of --ux4g-color-primary-*, so the brand-color override
+     below propagates into dark mode automatically, no extra work needed). */
+  .dark {
+    --background: 234 30% 8%;
+    --foreground: 220 15% 92%;
+    --card: 234 25% 12%;
+    --card-foreground: 220 15% 92%;
+    --popover: 234 25% 12%;
+    --popover-foreground: 220 15% 92%;
+    --primary: 214 89% 60%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 234 50% 55%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 234 20% 18%;
+    --muted-foreground: 220 10% 65%;
+    --accent: 214 50% 20%;
+    --accent-foreground: 214 89% 80%;
+    --success: 145 70% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 42 90% 55%;
+    --warning-foreground: 234 30% 12%;
+    --destructive: 1 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 234 20% 22%;
+    --input: 234 20% 22%;
+    --ring: 214 89% 60%;
+    --chart-1: 214 89% 60%;
+    --chart-2: 234 50% 55%;
+    --chart-3: 145 70% 45%;
+    --chart-4: 42 90% 55%;
+    --chart-5: 1 70% 55%;
   }
 }
 

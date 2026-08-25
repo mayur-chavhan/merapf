@@ -3,6 +3,7 @@ import { Inter, Noto_Sans_Devanagari } from "next/font/google";
 import "./globals.css";
 import { Providers } from "./providers";
 import { Toaster } from "@/components/ui/toaster";
+import { Ux4gRuntime } from "@/components/ux4g-runtime";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#FF6B35",
+  themeColor: "#1877F2",
 };
 
 export default function RootLayout({
@@ -34,8 +35,20 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${notoSansDevanagari.variable}`}>
+    <html
+      lang="en"
+      className={`${inter.variable} ${notoSansDevanagari.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        {/* Purged UX4G stylesheet — see scripts/purge-ux4g-css.mjs and
+            .scratch/009-ux4g-integration-spike.md. Not the vendor package's
+            own styles.css export (7.8MB, unpurged, ships every icon variant
+            and a redundant font family). */}
+        <link rel="stylesheet" href="/vendor/ux4g.purged.css" />
+      </head>
       <body className="font-sans antialiased bg-background text-foreground">
+        <Ux4gRuntime />
         <Providers>
           {children}
           <Toaster />
