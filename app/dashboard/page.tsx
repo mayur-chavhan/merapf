@@ -117,9 +117,9 @@ export default function DashboardPage() {
         <div className="journey-path flex flex-col gap-4">
           {/* Hero balance card */}
           <motion.div variants={item} className="journey-step">
-            <Card className="relative overflow-hidden border-none bg-gradient-to-br from-primary via-primary/50 to-white p-6 shadow-card-lg">
+            <Card className="relative overflow-hidden border-none bg-gradient-to-br from-primary via-primary/50 to-white p-6 shadow-card-lg dark:to-background">
               <p className="text-small text-muted-foreground">{t("totalBalance")}</p>
-              <p className="mt-1 text-[2rem] font-bold leading-tight text-secondary">{fmt(passbook.totalBalance)}</p>
+              <p className="mt-1 text-[2rem] font-bold leading-tight text-foreground">{fmt(passbook.totalBalance)}</p>
               <p className="mt-1 flex items-center gap-1 text-small font-medium text-success">
                 <ArrowUpRight className="h-4 w-4" />+{fmt(MONTHLY_INCREASE)} {t("thisMonth")}
               </p>

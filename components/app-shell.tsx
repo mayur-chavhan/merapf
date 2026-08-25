@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useAuth, useLanguage } from "@/app/providers";
 import { LanguageToggle } from "@/components/language-toggle";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
 import type { TranslationKey } from "@/lib/translations";
 
@@ -65,7 +66,11 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                 <Ux4gIcon name="notifications" />
               </button>
             </span>
-            <span className="ml-2 hidden text-small text-muted-foreground md:inline">
+            {/* Dark/light toggle, placed next to the profile name per the
+                design ask — visible at every breakpoint, unlike the
+                notification bell, since it's a real control not a decoration. */}
+            <ThemeToggle />
+            <span className="ml-1 hidden text-small text-muted-foreground md:inline">
               {lang === "hi" ? user?.nameHindi : user?.name}
             </span>
           </div>
@@ -111,11 +116,15 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
       <main className="mx-auto w-full max-w-5xl flex-1 px-4 py-6 pb-24 md:pb-6">{children}</main>
 
-      {/* ux4g-footer-primary reads --ux4g-bg-primary-strong (our saffron
-          override) — too loud for a footer. bg-secondary (navy) keeps the
-          "trust" role from docs/adr/002's color mapping; ux4g-footer-wrapper
-          still supplies UX4G's spacing/structure. */}
-      <footer className="ux4g-footer-wrapper hidden bg-secondary text-secondary-foreground md:block">
+      {/* ux4g-footer-primary reads --ux4g-bg-primary-strong (our brand-color
+          override) — too loud for a footer. A fixed navy keeps the "trust"
+          role from docs/adr/002's color mapping; hardcoded rather than
+          bg-secondary because --secondary intentionally lightens in dark
+          mode for text-contrast elsewhere, which made this footer turn
+          bright violet instead of staying a dark trust bar — a footer wants
+          the same dark navy regardless of theme. ux4g-footer-wrapper still
+          supplies UX4G's spacing/structure. */}
+      <footer className="ux4g-footer-wrapper hidden bg-[#1a237e] text-white dark:bg-[#11154a] md:block">
         <div className="ux4g-footer-row mx-auto max-w-5xl px-4 py-3 text-caption">
           <p>MeraPF — {t("footerDisclaimer")}</p>
         </div>

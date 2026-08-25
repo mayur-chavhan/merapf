@@ -13,6 +13,64 @@ import { translate, type Lang, type TranslationKey } from "@/lib/translations";
 
 const LANGUAGE_STORAGE_KEY = "merapf.lang";
 const AUTH_STORAGE_KEY = "merapf.auth";
+const THEME_STORAGE_KEY = "merapf.theme";
+
+// --- Theme ---
+
+export type Theme = "light" | "dark";
+
+type ThemeContextValue = {
+  theme: Theme;
+  setTheme: (theme: Theme) => void;
+  toggleTheme: () => void;
+};
+
+const ThemeContext = createContext<ThemeContextValue | null>(null);
+
+// Applies both the Tailwind `.dark` class and UX4G's `data-theme` attribute
+// (see app/globals.css and docs/adr/002 — UX4G's own dark-mode CSS reads
+// data-theme, Tailwind's dark: variants read the class; they're two
+// independent systems that both need to be driven from one toggle).
+function applyThemeToDocument(theme: Theme) {
+  document.documentElement.classList.toggle("dark", theme === "dark");
+  document.documentElement.setAttribute("data-theme", theme);
+}
+
+function ThemeProvider({ children }: { children: ReactNode }) {
+  const [theme, setThemeState] = useState<Theme>("light");
+
+  useEffect(() => {
+    const stored = localStorage.getItem(THEME_STORAGE_KEY) as Theme | null;
+    const initial = stored === "dark" || stored === "light" ? stored : "light";
+    setThemeState(initial);
+    applyThemeToDocument(initial);
+  }, []);
+
+  const setTheme = useCallback((next: Theme) => {
+    setThemeState(next);
+    localStorage.setItem(THEME_STORAGE_KEY, next);
+    applyThemeToDocument(next);
+  }, []);
+
+  const toggleTheme = useCallback(() => {
+    setThemeState((current) => {
+      const next = current === "light" ? "dark" : "light";
+      localStorage.setItem(THEME_STORAGE_KEY, next);
+      applyThemeToDocument(next);
+      return next;
+    });
+  }, []);
+
+  const value = useMemo(() => ({ theme, setTheme, toggleTheme }), [theme, setTheme, toggleTheme]);
+
+  return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
+}
+
+export function useTheme() {
+  const ctx = useContext(ThemeContext);
+  if (!ctx) throw new Error("useTheme must be used within ThemeProvider");
+  return ctx;
+}
 
 // --- Language ---
 
@@ -122,8 +180,10 @@ export function useAuth() {
 
 export function Providers({ children }: { children: ReactNode }) {
   return (
-    <LanguageProvider>
-      <AuthProvider>{children}</AuthProvider>
-    </LanguageProvider>
+    <ThemeProvider>
+      <LanguageProvider>
+        <AuthProvider>{children}</AuthProvider>
+      </LanguageProvider>
+    </ThemeProvider>
   );
 }

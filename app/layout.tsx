@@ -26,7 +26,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#FF9933",
+  themeColor: "#1877F2",
 };
 
 export default function RootLayout({
@@ -35,7 +35,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} ${notoSansDevanagari.variable}`}>
+    <html
+      lang="en"
+      className={`${inter.variable} ${notoSansDevanagari.variable}`}
+      suppressHydrationWarning
+    >
       <head>
         {/* Purged UX4G stylesheet — see scripts/purge-ux4g-css.mjs and
             .scratch/009-ux4g-integration-spike.md. Not the vendor package's

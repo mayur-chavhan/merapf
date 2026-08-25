@@ -59,19 +59,29 @@ simple, clear, and AI-guided for 70M+ Indian salaried workers.
 Redesign direction and rationale: see `docs/adr/002-ux4g-redesign-direction.md`
 and `CONTEXT.md` § Design Philosophy.
 
-- **Primary color:** India Saffron (#FF9933) — replaces the earlier #FF6B35
-- **Secondary:** Deep navy (#1A237E) — trust, stability, doubles as the
-  Chakra-inspired accent (no literal Ashoka Chakra imagery)
+- **Primary color:** Facebook Blue (#1877F2) — supersedes India Saffron
+  (#FF9933), which itself replaced the original #FF6B35. Applied to both
+  Tailwind's `--primary` and UX4G's own independent `--ux4g-color-primary-*`
+  scale (they're separate systems — see ADR-002).
+- **Secondary:** Deep navy (#1A237E) — trust, stability. No longer doubles as
+  a "Chakra-inspired accent" now that primary is blue, not saffron; still no
+  literal Ashoka Chakra imagery.
 - **Success:** Green (#00C853) — reserved for success/positive-balance states
   only, not used as a general brand color
 - **Warning:** Amber (#FFB300)
 - **Error:** Red (#E53935)
-- **Background:** Warm white (#FAFAFA)
-- **Cards:** White (#FFFFFF) with subtle shadow, 12px rounded corners
+- **Background:** Warm white (#FAFAFA) light / near-black navy dark
+- **Cards:** White (#FFFFFF) with subtle shadow, 12px rounded corners (light);
+  dark navy-tinted (dark)
 - **Typography:** Inter (English) + Noto Sans Devanagari (Hindi), 16px base
 - **Tricolor motif:** saffron→white→green used as a recurring functional
-  element (e.g. status/progress indicators across passbook, claims, EDLI),
-  not as three co-equal brand colors
+  element (e.g. the dashboard's journey-path connector) — hardcoded to actual
+  saffron/green hex, independent of the primary brand color, so it stays a
+  genuine tricolor regardless of what the brand color is
+- **Dark mode:** toggle next to the profile in the header
+  (`components/theme-toggle.tsx`), drives both Tailwind's `.dark` class and
+  UX4G's `data-theme="dark"` attribute. Full palette in `app/globals.css`'s
+  `.dark` block.
 - **Desktop shell:** full UX4G portal shell — header, breadcrumbs, footer;
   no persistent sidebar
 - **Mobile-first:** 375px primary, sticky bottom nav (UX4G-restyled, kept
