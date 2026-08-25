@@ -7,15 +7,21 @@ It reimagines the EPFO Member Portal — making PF, Pension, and EDLI Insurance
 simple, clear, and AI-guided for 70M+ Indian salaried workers.
 
 **Deadline:** August 28, 2026, 8:00 PM IST
-**Built with:** Next.js 14 + TypeScript + Tailwind + shadcn/ui + OpenAI API
+**Built with:** Next.js 14 + TypeScript + Tailwind + shadcn/ui + UX4G + OpenAI API
 **Deploy on:** Vercel (live public URL)
 
 ## Tech Stack
 
 - **Framework:** Next.js 14 (App Router) + TypeScript
-- **Styling:** Tailwind CSS + shadcn/ui (Radix + Tailwind)
+- **Styling:** Tailwind CSS + shadcn/ui (Radix + Tailwind) + UX4G (`ux4g-web-components`)
+  — UX4G supplies design tokens plus simple/static components (buttons, badges,
+  inputs, nav/header/footer, tables); Radix primitives are kept (not replaced)
+  for complex interactive components (Dialog, Tabs, Toast, Slider, Progress),
+  restyled with UX4G tokens. See ADR-002.
 - **Charts:** Recharts
-- **Icons:** lucide-react
+- **Icons:** Hybrid — UX4G's native SVG icon set inside UX4G-supplied structural
+  components; `lucide-react` for interior/signature elements (AI assistant,
+  dashboard action cards, status indicators). See ADR-002.
 - **Forms:** React Hook Form + Zod
 - **Animations:** Framer Motion
 - **Fonts:** next/font (Inter + Noto Sans Devanagari)
@@ -50,15 +56,29 @@ simple, clear, and AI-guided for 70M+ Indian salaried workers.
 
 ## Design System
 
-- **Primary color:** Saffron-orange (#FF6B35) — warm, Indian, approachable
-- **Secondary:** Deep navy (#1A237E) — trust, stability
-- **Success:** Green (#00C853)
+Redesign direction and rationale: see `docs/adr/002-ux4g-redesign-direction.md`
+and `CONTEXT.md` § Design Philosophy.
+
+- **Primary color:** India Saffron (#FF9933) — replaces the earlier #FF6B35
+- **Secondary:** Deep navy (#1A237E) — trust, stability, doubles as the
+  Chakra-inspired accent (no literal Ashoka Chakra imagery)
+- **Success:** Green (#00C853) — reserved for success/positive-balance states
+  only, not used as a general brand color
 - **Warning:** Amber (#FFB300)
 - **Error:** Red (#E53935)
 - **Background:** Warm white (#FAFAFA)
 - **Cards:** White (#FFFFFF) with subtle shadow, 12px rounded corners
 - **Typography:** Inter (English) + Noto Sans Devanagari (Hindi), 16px base
-- **Mobile-first:** 375px primary, sticky bottom nav, 48px tap targets
+- **Tricolor motif:** saffron→white→green used as a recurring functional
+  element (e.g. status/progress indicators across passbook, claims, EDLI),
+  not as three co-equal brand colors
+- **Desktop shell:** full UX4G portal shell — header, breadcrumbs, footer;
+  no persistent sidebar
+- **Mobile-first:** 375px primary, sticky bottom nav (UX4G-restyled, kept
+  rather than switched to an off-canvas menu), 48px tap targets
+- **Branding:** institutional-but-honestly-branded — no Government of India
+  wordmark styling, no national emblem/Chakra imagery, "MeraPF" branding
+  stays prominent, persistent "unofficial demo" badge
 
 ## Git Workflow
 

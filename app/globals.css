@@ -2,6 +2,15 @@
 @tailwind components;
 @tailwind utilities;
 
+/* The purge script (scripts/purge-ux4g-css.mjs) drops UX4G's own "Noto Sans" /
+   "Noto Sans Display" @font-face blocks — redundant with the Inter + Noto Sans
+   Devanagari already loaded via next/font in app/layout.tsx. Repoint UX4G's
+   font tokens here instead of letting them fall through to generic sans-serif. */
+:root {
+  --ux4g-font-family-base: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif;
+  --ux4g-font-family-display: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif;
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;

@@ -40,7 +40,14 @@
 
 ### Design Philosophy
 
-- "Fintech warmth, not government cold" — think Cred/PhonePe/Groww, not NIC
+- "Government-grade trust with fintech clarity" — UX4G's institutional rigor
+  (accessibility, form patterns, official credibility) executed with
+  Cred/PhonePe-level visual polish, not NIC-era government web design.
+  (Superseded 2026-08-25 the earlier "fintech warmth, not government cold"
+  framing — see ADR-002.)
+- Shell (header/nav/breadcrumbs/footer) reads institutional/UX4G; interior
+  app experience (dashboard cards, AI assistant, balance hero) stays warm
+  and fintech-native.
 - Every jargon term explained in plain language
 - AI guides every major decision
 - Mobile-first, Hindi-first, low-bandwidth-optimized

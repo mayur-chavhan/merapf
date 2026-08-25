@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "predev": "node scripts/purge-ux4g-css.mjs",
     "dev": "next dev",
+    "prebuild": "node scripts/purge-ux4g-css.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"
@@ -28,6 +30,7 @@
     "recharts": "^3.10.1",
     "tailwind-merge": "^3.6.0",
     "tailwindcss-animate": "^1.0.7",
+    "ux4g-web-components": "^1.0.13",
     "zod": "^4.4.3"
   },
   "devDependencies": {
@@ -37,6 +40,7 @@
     "eslint": "^8",
     "eslint-config-next": "14.2.35",
     "postcss": "^8",
+    "purgecss": "^8.0.0",
     "tailwindcss": "^3.4.1",
     "typescript": "^5"
   }
