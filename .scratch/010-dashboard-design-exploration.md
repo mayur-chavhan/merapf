@@ -20,3 +20,13 @@ End-to-end behavior: run design-shotgun, get a comparison board of variants, col
 ## Blocked by
 
 #009 (need to know real token values / whether the npm package or hand-ported tokens are in play)
+
+## Result
+
+Done, 2026-08-25. gstack's `/design-shotgun` AI image generation was unavailable (no OpenAI API key configured for the `design` binary — not in env, `~/.gstack/openai.json`, or the project's `.env.local`); by user's choice, built 3 real static HTML/CSS mockups instead (desktop 1280px + mobile 390px frames each), screenshotted with Playwright, reviewed inline:
+
+- **A) Civic Ledger** — AI woven into the balance hero as an inline strip; thin-outline icons; subtle saffron→white→green underline as a ledger-seal motif.
+- **B) Signal Dashboard** — radial saffron→green progress ring around the balance as the tricolor motif; floating AI chat bubble expanding into a panel; rounded-filled icons in colored circles.
+- **C) Guided Journey** — vertical stepped tricolor path connecting balance → schemes → actions → claims; per-card contextual AI tips instead of one AI bar; duotone icons.
+
+**Approved direction: C) Guided Journey.** Mockup source: `scripts/purge-ux4g-css.mjs`-adjacent scratch files at `/tmp/.../scratchpad/design-mockups/variant-c-guided-journey.html` (not committed — throwaway HTML mockup, not production code; #011 rebuilds the real thing in Next.js/UX4G/Tailwind, referencing this only for the visual direction).
