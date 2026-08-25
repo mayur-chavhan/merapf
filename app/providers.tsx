@@ -62,8 +62,8 @@ export type MockUser = {
 
 const DEMO_USER: MockUser = {
   uan: "100123456789",
-  name: "Rajesh Kumar",
-  nameHindi: "राजेश कुमार",
+  name: "Mayur Chavhan",
+  nameHindi: "मायूर चव्हान",
 };
 
 const DEMO_OTP = "1234";

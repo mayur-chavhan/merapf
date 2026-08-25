@@ -12,11 +12,11 @@
     "hash": "aa78b08996833b8cf49b13528b51a144"
   },
   "app/dashboard/page.tsx": {
-    "mtime": 1787600496782.5337,
+    "mtime": 1787640385775.8755,
     "hash": "79b9f7fb54b27e015b48e12e52314d40"
   },
   "app/help/page.tsx": {
-    "mtime": 1787600041309.497,
+    "mtime": 1787640385778.8755,
     "hash": "f946b7c328c26c6a155a5749792f97e1"
   },
   "app/insurance/page.tsx": {
@@ -28,7 +28,7 @@
     "hash": "52e381f661d071870a478846bec17b2b"
   },
   "app/page.tsx": {
-    "mtime": 1787600496782.7893,
+    "mtime": 1787640385778.8755,
     "hash": "7ffe07e448dfbe071d10899392ab345d"
   },
   "app/passbook/page.tsx": {
@@ -40,7 +40,7 @@
     "hash": "ffca02c60f5f84d02becb530895b1354"
   },
   "app/providers.tsx": {
-    "mtime": 1787597190325.5505,
+    "mtime": 1787640385779.8755,
     "hash": "24f4b28b14d72eb54ff9633068b2498d"
   },
   "app/transfer/page.tsx": {
@@ -48,15 +48,15 @@
     "hash": "72130bd7fedc06888fc0469249542cbc"
   },
   "app/withdraw/check/page.tsx": {
-    "mtime": 1787598889216.3074,
+    "mtime": 1787640385782.8755,
     "hash": "f1dcb6a0b6bd8000da76f6c754a64335"
   },
   "components/app-shell.tsx": {
-    "mtime": 1787597190325.5505,
+    "mtime": 1787640385782.8755,
     "hash": "f4f0a26b768b09c1785d9bda4472452c"
   },
   "components/language-toggle.tsx": {
-    "mtime": 1787597190326.8735,
+    "mtime": 1787640385782.8755,
     "hash": "7404ae1964b8617e3767e8bda3e92aba"
   },
   "components/ui/badge.tsx": {
@@ -64,11 +64,11 @@
     "hash": "d418e7d17e73d698299284a0e46e3e9f"
   },
   "components/ui/button.tsx": {
-    "mtime": 1787597190327.1223,
+    "mtime": 1787640385783.8755,
     "hash": "4870ecf032591e7dc71cd4e3c36bb683"
   },
   "components/ui/card.tsx": {
-    "mtime": 1787597190327.1223,
+    "mtime": 1787640385784.8755,
     "hash": "9f1da48791217371e13fa28ce90ae444"
   },
   "components/ui/dialog.tsx": {
@@ -76,7 +76,7 @@
     "hash": "b50bd6bf4e382e6550c29c49f65ca7a9"
   },
   "components/ui/input.tsx": {
-    "mtime": 1787597190327.1223,
+    "mtime": 1787640385784.8755,
     "hash": "962daebde14319230f0cbf88a8472f70"
   },
   "components/ui/progress.tsx": {
@@ -108,7 +108,7 @@
     "hash": "8be7876e08c12ac4eea618920cd25285"
   },
   "lib/translations.ts": {
-    "mtime": 1787600041310.1191,
+    "mtime": 1787640385784.8755,
     "hash": "b92ced9b5e3a7b4d1729b1e935287c82"
   },
   "lib/utils.ts": {
@@ -116,7 +116,7 @@
     "hash": "5a6fd53fdcf2be529e9cc0b718fde352"
   },
   "lib/withdrawal-rules.ts": {
-    "mtime": 1787598396725.2412,
+    "mtime": 1787640385788.8755,
     "hash": "fc6665e548e37b99b6e8372432703180"
   },
   "next.config.mjs": {
@@ -128,7 +128,7 @@
     "hash": "b7941c02b947e17ae32f67ae7e664ec8"
   },
   "tailwind.config.ts": {
-    "mtime": 1787600496782.7893,
+    "mtime": 1787640385789.8755,
     "hash": "04218ee4762f40a06f14c784feaf15e1"
   },
   ".scratch/001-project-skeleton-and-login.md": {
@@ -194,5 +194,9 @@
   "specs/openspec.md": {
     "mtime": 1787596349145.164,
     "hash": "1df36a2578aa7fc2e8049521e8f3ae62"
+  },
+  ".graphify/GRAPH_REPORT.md": {
+    "mtime": 1787640385773.3186,
+    "hash": "4e71da893b33823eddc7fcfe3e13cfe0"
   }
 }
