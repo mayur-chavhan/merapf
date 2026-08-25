@@ -2,6 +2,10 @@
 labels: [ready-for-agent]
 ---
 
+## Result
+
+Done, 2026-08-25. Full findings and two integration gotchas (UX4G component classes beating Tailwind's `hidden` utility on the same element; UX4G's own README breadcrumb example not matching its real CSS) recorded in `docs/adr/002-ux4g-redesign-direction.md` addendum. Verified live with Playwright (not just build passing): logged in, screenshotted at 375px/390px/768px/1280px, confirmed zero horizontal overflow, zero console errors, breadcrumb divider renders, tricolor journey-path + per-card AI tip tag render, mobile bottom nav pinned correctly, other pages (spot-checked Passbook) unaffected by the shell changes. Ready for #012 rollout.
+
 # Shell + Dashboard Reference Build
 
 ## What to build

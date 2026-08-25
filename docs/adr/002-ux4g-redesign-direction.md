@@ -49,6 +49,15 @@ Point 3 above (hybrid integration) was decided before the package itself was ver
 
 Artifacts from this spike carried forward into #011: `components/ux4g-runtime.tsx`, `scripts/purge-ux4g-css.mjs`, the `app/globals.css` font-token override, the `<link>` wiring in `app/layout.tsx`. The `app/spike-a` and `app/spike-b` throwaway routes were deleted once findings were recorded.
 
+## Addendum (2026-08-25): #011 reference build — two integration gotchas
+
+`components/app-shell.tsx` and `app/dashboard/page.tsx` rebuilt for real (UX4G portal shell: header/nav/breadcrumb/footer, no sidebar; Guided Journey dashboard direction from #010). Verified live with Playwright across 375px/390px/768px/1280px — no horizontal overflow, no console errors, all other pages using `AppShell` unaffected. Two non-obvious UX4G integration bugs found and fixed, worth recording since they'll recur on any future UX4G component work:
+
+1. **UX4G's own component classes can beat Tailwind's `hidden`/responsive-display utilities.** UX4G groups shared layout rules under `:is(...)` selectors that set `display` explicitly — e.g. `.ux4g-icon-btn{display:inline-flex}` and `:is(.ux4g-tag-tonal-primary,.ux4g-tag-tonal-warning){display:flex}`. A Tailwind `hidden md:inline-flex` on the *same element* as a `ux4g-*` class loses the cascade tie (both are effectively single-class specificity; load order decides) — the element stays visible on mobile, which caused a real page-level horizontal-overflow bug (a `hidden` notification icon-button was still rendering at 40px wide past the viewport edge). **Fix pattern**: never put a Tailwind display/visibility utility on the same element as a `ux4g-*` class — wrap it in a plain element instead (`<span className="hidden md:inline-flex"><button className="ux4g-icon-btn ...">`). Applied in `AppShell` for the notification button and the "Unofficial Demo" tag.
+2. **UX4G's own README examples don't always match what its compiled CSS expects.** The README's Breadcrumb example (`<nav class="ux4g-breadcrumb ux4g-breadcrumb-divider"><a/><a/><span/></nav>`) renders with no divider at all — the actual divider rule is `.ux4g-breadcrumb-divider .ux4g-breadcrumb-item + .ux4g-breadcrumb-item::before{content:"›"}`, which needs `<li className="ux4g-breadcrumb-item">` siblings inside a list, not bare `<a>`/`<span>` children. Fixed by using the structure the CSS actually targets (verified by grepping the vendor stylesheet directly, not trusting the README). Worth checking any other UX4G component against its real CSS selectors before shipping, rather than copying README snippets verbatim.
+
+Also confirmed: the mobile bottom nav's 48px tap targets, the tricolor journey-path motif, and the per-card AI tip tag (EDLI: "Most miss this!") all render as designed. Language toggle needed responsive padding/gap tightening (`px-1.5`/`gap-0.5` below `sm:`) to fit 3 language pills in the header without contributing to page-level overflow at 375px.
+
 ## Consequences
 
 - `CONTEXT.md`'s original "fintech warmth, not government cold" framing no longer holds as a blanket rule — it now applies to the interior experience only, not the shell.

@@ -92,6 +92,16 @@ const translations = {
     hi: "सहायता",
     mr: "मदत",
   },
+  unofficialDemo: {
+    en: "Unofficial Demo",
+    hi: "अनौपचारिक डेमो",
+    mr: "अनधिकृत डेमो",
+  },
+  footerDisclaimer: {
+    en: "Reimagined EPFO Member Portal · Not affiliated with the Government of India · Mock data only",
+    hi: "पुनर्कल्पित EPFO सदस्य पोर्टल · भारत सरकार से संबद्ध नहीं · केवल मॉक डेटा",
+    mr: "पुनर्कल्पित EPFO सदस्य पोर्टल · भारत सरकारशी संलग्न नाही · फक्त मॉक डेटा",
+  },
   logout: {
     en: "Logout",
     hi: "लॉग आउट",
@@ -156,6 +166,11 @@ const translations = {
     en: "EDLI Cover",
     hi: "EDLI कवर",
     mr: "EDLI कवच",
+  },
+  edliTipTag: {
+    en: "Most miss this!",
+    hi: "ज़्यादातर को पता नहीं!",
+    mr: "बहुतेकांना माहीत नाही!",
   },
   edliSubtitle: {
     en: "Free Life Insurance — No premium",

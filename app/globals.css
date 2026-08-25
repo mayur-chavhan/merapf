@@ -33,6 +33,39 @@
   .shadow-glow-primary {
     box-shadow: 0 0 30px -5px hsl(var(--primary) / 0.4), 0 4px 20px -4px hsl(var(--primary) / 0.1);
   }
+
+  /* "Guided Journey" dashboard motif (docs/adr/002, .scratch/010 approved
+     direction) — a stepped saffron→white→success connector, the recurring
+     tricolor motif standing in for the app's "AI guides every decision"
+     philosophy rather than a literal flag stripe. */
+  .journey-path {
+    position: relative;
+    padding-left: 1.75rem;
+  }
+  .journey-path::before {
+    content: "";
+    position: absolute;
+    left: 0.625rem;
+    top: 0.75rem;
+    bottom: 0.75rem;
+    width: 3px;
+    border-radius: 999px;
+    background: linear-gradient(180deg, hsl(var(--primary)) 0%, #fff 50%, hsl(var(--success)) 100%);
+  }
+  .journey-step {
+    position: relative;
+  }
+  .journey-step::before {
+    content: "";
+    position: absolute;
+    left: -1.75rem;
+    top: 0.875rem;
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 999px;
+    background: hsl(var(--card));
+    border: 3px solid hsl(var(--primary));
+  }
 }
 
 @keyframes gradient-shift {
@@ -64,13 +97,13 @@
     --card-foreground: 234 30% 12%;
     --popover: 0 0% 100%;
     --popover-foreground: 234 30% 12%;
-    --primary: 16 100% 60%;
+    --primary: 30 100% 60%;
     --primary-foreground: 0 0% 100%;
     --secondary: 234 66% 30%;
     --secondary-foreground: 0 0% 100%;
     --muted: 220 15% 94%;
     --muted-foreground: 220 10% 40%;
-    --accent: 16 100% 95%;
+    --accent: 30 100% 95%;
     --accent-foreground: 234 66% 30%;
     --success: 145 100% 39%;
     --success-foreground: 0 0% 100%;
@@ -80,8 +113,8 @@
     --destructive-foreground: 0 0% 100%;
     --border: 220 15% 88%;
     --input: 220 15% 88%;
-    --ring: 16 100% 60%;
-    --chart-1: 16 100% 60%;
+    --ring: 30 100% 60%;
+    --chart-1: 30 100% 60%;
     --chart-2: 234 66% 30%;
     --chart-3: 145 100% 39%;
     --chart-4: 42 100% 50%;
