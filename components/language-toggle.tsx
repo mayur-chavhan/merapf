@@ -1,44 +1,35 @@
 "use client";
 
-import { Check, ChevronDown, Globe } from "lucide-react";
 import { useLanguage } from "@/app/providers";
 import { languages } from "@/lib/translations";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from "@/components/ui/dropdown-menu";
+import { cn } from "@/lib/utils";
 
 export function LanguageToggle() {
   const { lang, setLang } = useLanguage();
-  const current = languages.find((l) => l.code === lang);
 
   return (
-    <DropdownMenu>
-      <DropdownMenuTrigger asChild>
+    <div
+      role="radiogroup"
+      aria-label="Select language"
+      className="flex items-center gap-1 rounded-full bg-muted p-1"
+    >
+      {languages.map((l) => (
         <button
+          key={l.code}
           type="button"
-          aria-label="Select language"
-          className="flex min-h-[36px] items-center gap-1.5 rounded-full px-2 py-1.5 text-small font-medium text-foreground transition-colors hover:bg-muted sm:px-3"
+          role="radio"
+          aria-checked={lang === l.code}
+          onClick={() => setLang(l.code)}
+          className={cn(
+            "rounded-full px-3 py-1.5 text-small font-medium transition-colors min-h-[36px]",
+            lang === l.code
+              ? "bg-primary text-primary-foreground"
+              : "text-muted-foreground hover:text-foreground"
+          )}
         >
-          <Globe className="h-4 w-4" />
-          <span className="hidden sm:inline">{current?.label}</span>
-          <ChevronDown className="h-3.5 w-3.5" />
+          {l.label}
         </button>
-      </DropdownMenuTrigger>
-      <DropdownMenuContent align="end" className="w-40">
-        {languages.map((l) => (
-          <DropdownMenuItem
-            key={l.code}
-            onSelect={() => setLang(l.code)}
-            className="flex items-center justify-between gap-2"
-          >
-            {l.label}
-            {lang === l.code && <Check className="h-4 w-4 text-primary" />}
-          </DropdownMenuItem>
-        ))}
-      </DropdownMenuContent>
-    </DropdownMenu>
+      ))}
+    </div>
   );
 }

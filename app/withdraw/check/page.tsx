@@ -165,16 +165,14 @@ export default function WithdrawCheckPage() {
             >
               <h2 className="mb-4 text-h3 font-semibold">{t("q1Title")}</h2>
               <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-                {REASON_META.map(({ id, icon: Icon }) => (
+                {REASON_META.map(({ id, emoji }) => (
                   <button
                     key={id}
                     type="button"
                     onClick={() => selectReason(id)}
                     className="flex min-h-[96px] flex-col items-center justify-center gap-2 rounded-xl border bg-card p-4 text-center shadow-sm transition-colors hover:border-primary hover:bg-primary/5"
                   >
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
-                      <Icon className="h-5 w-5" strokeWidth={2} />
-                    </span>
+                    <span className="text-2xl">{emoji}</span>
                     <span className="text-small font-medium">{t(REASON_LABEL_KEY[id])}</span>
                   </button>
                 ))}

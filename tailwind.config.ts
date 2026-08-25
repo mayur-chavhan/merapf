@@ -48,10 +48,6 @@ const config: Config = {
           DEFAULT: "hsl(var(--destructive))",
           foreground: "hsl(var(--destructive-foreground))",
         },
-        info: {
-          DEFAULT: "hsl(var(--info))",
-          foreground: "hsl(var(--info-foreground))",
-        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -109,7 +105,6 @@ const config: Config = {
         "glow-green": "0 0 30px -5px hsl(var(--success) / 0.4), 0 4px 20px -4px hsl(var(--success) / 0.1)",
         "glow-primary": "0 0 30px -5px hsl(var(--primary) / 0.4), 0 4px 20px -4px hsl(var(--primary) / 0.1)",
         "card-lg": "0 10px 40px -10px hsl(var(--primary) / 0.25), 0 4px 20px -4px hsl(var(--primary) / 0.1)",
-        "card-hover": "0 8px 30px -5px hsl(var(--primary) / 0.15), 0 2px 10px -2px hsl(var(--primary) / 0.08)",
       },
     },
   },

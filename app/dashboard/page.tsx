@@ -8,7 +8,6 @@ import {
   Wallet,
   Landmark,
   ShieldCheck,
-  Sparkles,
   Bot,
   BookOpen,
   Home,
@@ -52,13 +51,13 @@ const AI_ACTIONS: { labelKey: TranslationKey; icon: LucideIcon; href?: string }[
   { labelKey: "actionFileGrievance", icon: Bot },
 ];
 
-const QUICK_ACTIONS: { labelKey: TranslationKey; icon: LucideIcon; href: string }[] = [
-  { labelKey: "navPassbook", icon: BookOpen, href: "/passbook" },
-  { labelKey: "qaWithdraw", icon: Home, href: "/withdraw/check" },
-  { labelKey: "qaTransfer", icon: RefreshCw, href: "/transfer" },
-  { labelKey: "navClaims", icon: FileText, href: "/claims" },
-  { labelKey: "qaInsurance", icon: Shield, href: "/insurance" },
-  { labelKey: "navHelp", icon: HelpCircle, href: "/help" },
+const QUICK_ACTIONS: { labelKey: TranslationKey; icon: LucideIcon; href: string; emoji: string }[] = [
+  { labelKey: "navPassbook", icon: BookOpen, href: "/passbook", emoji: "📊" },
+  { labelKey: "qaWithdraw", icon: Home, href: "/withdraw/check", emoji: "🏠" },
+  { labelKey: "qaTransfer", icon: RefreshCw, href: "/transfer", emoji: "🔄" },
+  { labelKey: "navClaims", icon: FileText, href: "/claims", emoji: "📋" },
+  { labelKey: "qaInsurance", icon: Shield, href: "/insurance", emoji: "🛡️" },
+  { labelKey: "navHelp", icon: HelpCircle, href: "/help", emoji: "❓" },
 ];
 
 const TIP_KEYS: TranslationKey[] = ["tipEdli", "tipTransfer", "tipInterest"];
@@ -113,9 +112,9 @@ export default function DashboardPage() {
 
         {/* Hero balance card */}
         <motion.div variants={item}>
-          <Card className="relative overflow-hidden border-none bg-gradient-primary p-6 shadow-card-lg">
+          <Card className="relative overflow-hidden border-none bg-gradient-to-br from-primary via-primary/50 to-white p-6 shadow-card-lg">
             <p className="text-small text-muted-foreground">{t("totalBalance")}</p>
-            <p className="mt-1 text-[2rem] font-bold leading-tight text-primary">{fmt(passbook.totalBalance)}</p>
+            <p className="mt-1 text-[2rem] font-bold leading-tight text-secondary">{fmt(passbook.totalBalance)}</p>
             <p className="mt-1 flex items-center gap-1 text-small font-medium text-success">
               <ArrowUpRight className="h-4 w-4" />+{fmt(MONTHLY_INCREASE)} {t("thisMonth")}
             </p>
@@ -149,7 +148,7 @@ export default function DashboardPage() {
             <span className="mt-1 inline-block text-small font-medium text-primary">{t("calculate")} →</span>
           </Card>
 
-          <Card className="min-w-[75%] shrink-0 snap-start border-success/30 bg-success/5 p-4 shadow-glow-green ring-2 ring-success/20 md:min-w-0">
+          <Card className="min-w-[75%] shrink-0 snap-start border-success/30 bg-success/5 p-4 shadow-glow-green md:min-w-0">
             <div className="flex items-center gap-2 text-secondary">
               <ShieldCheck className="h-5 w-5 text-success" />
               <span className="font-semibold">{t("edliTitle")}</span>
@@ -164,31 +163,22 @@ export default function DashboardPage() {
 
         {/* AI Assistant bar */}
         <motion.div variants={item}>
-          <Card className="bg-gradient-to-br from-primary/5 to-secondary/5 p-4 shadow-sm">
-            <p className="flex items-center gap-2 font-semibold text-primary">
-              <Sparkles className="h-5 w-5" />
-              {t("aiAssistantTitle")}
-            </p>
+          <Card className="p-4 shadow-sm">
+            <p className="flex items-center gap-2 font-semibold">🤖 {t("aiAssistantTitle")}</p>
             <p className="mt-1 text-small text-muted-foreground">{t("aiAssistantPrompt")}</p>
-            <div className="-mx-4 mt-3 flex gap-3 overflow-x-auto px-4 pb-1 md:mx-0 md:grid md:grid-cols-5 md:overflow-visible md:px-0">
+            <div className="mt-3 flex flex-wrap gap-2">
               {AI_ACTIONS.map(({ labelKey, icon: Icon, href }) => {
                 const className =
-                  "flex min-w-[84px] shrink-0 flex-col items-center gap-2 rounded-xl border border-border/50 bg-white p-3 text-center shadow-sm transition-all hover:-translate-y-0.5 hover:shadow-md active:scale-95 md:min-w-0";
-                const content = (
-                  <>
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
-                      <Icon className="h-5 w-5" strokeWidth={2} />
-                    </span>
-                    <span className="text-caption font-medium text-foreground">{t(labelKey)}</span>
-                  </>
-                );
+                  "inline-flex items-center gap-2 rounded-full border bg-background px-4 py-2 text-small font-medium text-foreground transition-colors hover:bg-accent";
                 return href ? (
                   <Link key={labelKey} href={href} className={className}>
-                    {content}
+                    <Icon className="h-4 w-4" />
+                    {t(labelKey)}
                   </Link>
                 ) : (
                   <button key={labelKey} type="button" className={className}>
-                    {content}
+                    <Icon className="h-4 w-4" />
+                    {t(labelKey)}
                   </button>
                 );
               })}
@@ -198,12 +188,10 @@ export default function DashboardPage() {
 
         {/* Quick actions grid */}
         <motion.div variants={item} className="grid grid-cols-3 gap-4 md:grid-cols-6">
-          {QUICK_ACTIONS.map(({ labelKey, href, icon: Icon }) => (
+          {QUICK_ACTIONS.map(({ labelKey, href, emoji }) => (
             <Link key={href} href={href}>
               <Card className="flex flex-col items-center gap-1 p-4 text-center shadow-sm transition-all duration-200 hover:scale-[1.02] hover:shadow-md">
-                <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary">
-                  <Icon className="h-5 w-5" strokeWidth={2} />
-                </span>
+                <span className="text-xl">{emoji}</span>
                 <span className="text-caption font-medium">{t(labelKey)}</span>
               </Card>
             </Link>
@@ -213,7 +201,7 @@ export default function DashboardPage() {
         {/* Active claims */}
         {activeClaim && (
           <motion.div variants={item}>
-            <Card className="border-l-4 border-warning bg-gradient-warm p-4 shadow-sm">
+            <Card className="p-4 shadow-sm">
               <p className="flex items-center gap-2 font-semibold text-warning">
                 <Clock className="h-4 w-4" />
                 {activeClaim.type} — {formatShortDate(activeClaim.filedDate)}

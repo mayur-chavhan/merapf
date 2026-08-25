@@ -9,7 +9,7 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { translate, languages, type Lang, type TranslationKey } from "@/lib/translations";
+import { translate, type Lang, type TranslationKey } from "@/lib/translations";
 
 const LANGUAGE_STORAGE_KEY = "merapf.lang";
 const AUTH_STORAGE_KEY = "merapf.auth";
@@ -29,7 +29,7 @@ function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const stored = localStorage.getItem(LANGUAGE_STORAGE_KEY) as Lang | null;
-    if (stored && languages.some((l) => l.code === stored)) {
+    if (stored === "hi" || stored === "en" || stored === "mr") {
       setLangState(stored);
     }
   }, []);
